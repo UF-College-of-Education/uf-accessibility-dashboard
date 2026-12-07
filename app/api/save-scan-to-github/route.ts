@@ -133,9 +133,25 @@ function urlToFilename(url: string): { host: string; path: string; full: string 
   }
 }
 
+// This route commits to the PUBLIC repo's main branch (which auto-deploys to production),
+// so it must not be callable by anyone on the internet. Real Scan only runs locally (needs n8n),
+// so the route is disabled on Vercel unless the caller sends the SAVE_SCAN_SECRET header.
+function isAuthorized(request: NextRequest): boolean {
+  if (process.env.VERCEL !== '1') return true; // local `npm run dev`
+  const secret = process.env.SAVE_SCAN_SECRET;
+  return !!secret && request.headers.get('x-save-scan-secret') === secret;
+}
+
 export async function POST(request: NextRequest) {
   const startTime = Date.now();
-  
+
+  if (!isAuthorized(request)) {
+    return NextResponse.json(
+      { success: false, error: 'Saving scans to GitHub is disabled on the hosted site. Run the dashboard locally to save scans.' },
+      { status: 403 }
+    );
+  }
+
   try {
     if (!GITHUB_TOKEN) {
       return NextResponse.json(
