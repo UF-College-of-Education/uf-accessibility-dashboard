@@ -164,6 +164,10 @@ export default function StatusCheckPage({ sites }: Props) {
 
       const updated = { ...statuses };
       for (const url of fourOhFourUrls) {
+        // Never override a status the team set (e.g. Completed). Otherwise editing the
+        // assignee/notes on that page would write "404 - Not Found" back to the sheet.
+        const current = updated[url]?.status;
+        if (current && current !== 'not-started') continue;
         updated[url] = {
           status: '404',
           assignedTo: updated[url]?.assignedTo || '',
