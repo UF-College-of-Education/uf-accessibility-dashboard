@@ -1,6 +1,6 @@
 {
   "description": "Custom sites to ADD to Noah's data. These are sites missing from the web mapper.",
-  "lastUpdated": "2026-04-20",
+  "lastUpdated": "2026-12-07",
   "subsites": [
     {
       "id": "education-ufl-edu",
@@ -4562,6 +4562,266 @@
           "path": "/hdose/author/evejung/page/2/",
           "title": "evekung, Author at School of Human Development and Organizational Studies in Education (HDOSE) - Page 2 of 2",
           "url": "https://education.ufl.edu/hdose/author/evejung/page/2/"
+        },
+        {
+          "path": "/patsy-nelms-literacy-initiative/",
+          "title": "Patsy Nelms Literacy Initiative - UF College of Education",
+          "url": "https://education.ufl.edu/patsy-nelms-literacy-initiative/"
+        },
+        {
+          "path": "/k12-collaborative/",
+          "title": "Homepage - Florida K-12 Leadership Collaborative",
+          "url": "https://education.ufl.edu/k12-collaborative/"
+        },
+        {
+          "path": "/k12-collaborative/2026-2027-florida-k-12-leadership-collaborative/",
+          "title": "2026-2027 Florida K-12 Leadership Collaborative - Florida K-12 Leadership Collaborative",
+          "url": "https://education.ufl.edu/k12-collaborative/2026-2027-florida-k-12-leadership-collaborative/"
+        },
+        {
+          "path": "/k12-collaborative/florida-k-12-leadership-collaborative-development-team/",
+          "title": "Florida K-12 Leadership Collaborative Development Team - Florida K-12 Leadership Collaborative",
+          "url": "https://education.ufl.edu/k12-collaborative/florida-k-12-leadership-collaborative-development-team/"
+        },
+        {
+          "path": "/personnel-affairs/2026/05/05/2037/",
+          "title": "College of Education — Promotion and Tenure Criteria - Personnel Affairs",
+          "url": "https://education.ufl.edu/personnel-affairs/2026/05/05/2037/"
+        },
+        {
+          "path": "/personnel-affairs/2026/08/25/fpc-meeting-april-20-2026/",
+          "title": "FPC Meeting, April 20, 2026 - Personnel Affairs",
+          "url": "https://education.ufl.edu/personnel-affairs/2026/08/25/fpc-meeting-april-20-2026/"
+        },
+        {
+          "path": "/personnel-affairs/2026/08/25/fpc-meeting-march-23-2026/",
+          "title": "FPC Meeting, March 23, 2026 - Personnel Affairs",
+          "url": "https://education.ufl.edu/personnel-affairs/2026/08/25/fpc-meeting-march-23-2026/"
+        },
+        {
+          "path": "/personnel-affairs/2026/09/16/ccc-meeting-minutes-april-13-2026/",
+          "title": "CCC Meeting Minutes - April 13, 2026 - Personnel Affairs",
+          "url": "https://education.ufl.edu/personnel-affairs/2026/09/16/ccc-meeting-minutes-april-13-2026/"
+        },
+        {
+          "path": "/personnel-affairs/2026/10/15/bac-annual-report-2025-2026/",
+          "title": "BAC ANNUAL REPORT 2025-2026 - Personnel Affairs",
+          "url": "https://education.ufl.edu/personnel-affairs/2026/10/15/bac-annual-report-2025-2026/"
+        },
+        {
+          "path": "/personnel-affairs/2026/10/15/september-14-2026/",
+          "title": "September 14, 2026 - Personnel Affairs",
+          "url": "https://education.ufl.edu/personnel-affairs/2026/10/15/september-14-2026/"
+        },
+        {
+          "path": "/personnel-affairs/2026/10/26/coe-fall-kickoff-faculty-meeting-fpc-meeting-september-21-2026/",
+          "title": "COE Fall Kickoff Faculty Meeting / FPC Meeting September 21, 2026 - Personnel Affairs",
+          "url": "https://education.ufl.edu/personnel-affairs/2026/10/26/coe-fall-kickoff-faculty-meeting-fpc-meeting-september-21-2026/"
+        },
+        {
+          "path": "/personnel-affairs/2026/11/12/october-12-2026/",
+          "title": "October 12, 2026 - Personnel Affairs",
+          "url": "https://education.ufl.edu/personnel-affairs/2026/11/12/october-12-2026/"
+        },
+        {
+          "path": "/personnel-affairs/2026/11/20/fpc-meeting-octomber-19-2026/",
+          "title": "FPC MEETING, OCTOMBER 19, 2026 - Personnel Affairs",
+          "url": "https://education.ufl.edu/personnel-affairs/2026/11/20/fpc-meeting-octomber-19-2026/"
+        },
+        {
+          "path": "/coe-college-employment/",
+          "title": "Coe College Employment",
+          "url": "https://education.ufl.edu/coe-college-employment/"
+        },
+        {
+          "path": "/event/ai-days-college-day/",
+          "title": "Ai Days College Day",
+          "url": "https://education.ufl.edu/event/ai-days-college-day/"
+        },
+        {
+          "path": "/event/buttons-and-bookmarks-welcome-week-26/",
+          "title": "Buttons And Bookmarks Welcome Week 26",
+          "url": "https://education.ufl.edu/event/buttons-and-bookmarks-welcome-week-26/"
+        },
+        {
+          "path": "/event/doughnuts-with-the-deans-welcome-week-26/",
+          "title": "Doughnuts With The Deans Welcome Week 26",
+          "url": "https://education.ufl.edu/event/doughnuts-with-the-deans-welcome-week-26/"
+        },
+        {
+          "path": "/event/fall-26-classes-begin/",
+          "title": "Fall 26 Classes Begin",
+          "url": "https://education.ufl.edu/event/fall-26-classes-begin/"
+        },
+        {
+          "path": "/event/grateful-gator-day-2026/",
+          "title": "Grateful Gator Day 2026",
+          "url": "https://education.ufl.edu/event/grateful-gator-day-2026/"
+        },
+        {
+          "path": "/event/ice-cream-social-welcome-week-26/",
+          "title": "Ice Cream Social Welcome Week 26",
+          "url": "https://education.ufl.edu/event/ice-cream-social-welcome-week-26/"
+        },
+        {
+          "path": "/event/international-education-week/",
+          "title": "International Education Week",
+          "url": "https://education.ufl.edu/event/international-education-week/"
+        },
+        {
+          "path": "/event/time-matters-clocks-calendars-and-american-schools-special-guest-lecture-dr-sevan-terzian/",
+          "title": "Time Matters Clocks Calendars And American Schools Special Guest Lecture Dr Sevan Terzian",
+          "url": "https://education.ufl.edu/event/time-matters-clocks-calendars-and-american-schools-special-guest-lecture-dr-sevan-terzian/"
+        },
+        {
+          "path": "/event/uf-college-of-education-international-fair/",
+          "title": "Uf College Of Education International Fair",
+          "url": "https://education.ufl.edu/event/uf-college-of-education-international-fair/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/events/"
+        },
+        {
+          "path": "/faculty-staff-resources/",
+          "title": "Faculty Staff Resources",
+          "url": "https://education.ufl.edu/faculty-staff-resources/"
+        },
+        {
+          "path": "/graduation/",
+          "title": "Graduation",
+          "url": "https://education.ufl.edu/graduation/"
+        },
+        {
+          "path": "/instagram/",
+          "title": "Instagram",
+          "url": "https://education.ufl.edu/instagram/"
+        },
+        {
+          "path": "/linktree/",
+          "title": "Linktree",
+          "url": "https://education.ufl.edu/linktree/"
+        },
+        {
+          "path": "/notice-of-search-committee-meeting-2/",
+          "title": "Notice Of Search Committee Meeting 2",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meeting-2/"
+        },
+        {
+          "path": "/notice-of-search-committee-meeting-june-24-requisition-539687/",
+          "title": "Notice Of Search Committee Meeting June 24 Requisition 539687",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meeting-june-24-requisition-539687/"
+        },
+        {
+          "path": "/notice-of-search-committee-meeting-june-4/",
+          "title": "Notice Of Search Committee Meeting June 4",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meeting-june-4/"
+        },
+        {
+          "path": "/notice-of-search-committee-meeting-june-9/",
+          "title": "Notice Of Search Committee Meeting June 9",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meeting-june-9/"
+        },
+        {
+          "path": "/notice-of-search-committee-meeting-may-28/",
+          "title": "Notice Of Search Committee Meeting May 28",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meeting-may-28/"
+        },
+        {
+          "path": "/notice-of-search-committee-meeting-november-12/",
+          "title": "Notice Of Search Committee Meeting November 12",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meeting-november-12/"
+        },
+        {
+          "path": "/notice-of-search-committee-meeting-november-17-20/",
+          "title": "Notice Of Search Committee Meeting November 17 20",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meeting-november-17-20/"
+        },
+        {
+          "path": "/notice-of-search-committee-meeting-november-18-19/",
+          "title": "Notice Of Search Committee Meeting November 18 19",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meeting-november-18-19/"
+        },
+        {
+          "path": "/notice-of-search-committee-meeting-november-20-2/",
+          "title": "Notice Of Search Committee Meeting November 20 2",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meeting-november-20-2/"
+        },
+        {
+          "path": "/notice-of-search-committee-meeting-november-20/",
+          "title": "Notice Of Search Committee Meeting November 20",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meeting-november-20/"
+        },
+        {
+          "path": "/notice-of-search-committee-meeting-september-25/",
+          "title": "Notice Of Search Committee Meeting September 25",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meeting-september-25/"
+        },
+        {
+          "path": "/notice-of-search-committee-meeting-tuesday-april-14/",
+          "title": "Notice Of Search Committee Meeting Tuesday April 14",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meeting-tuesday-april-14/"
+        },
+        {
+          "path": "/notice-of-search-committee-meeting-tuesday-april-21/",
+          "title": "Notice Of Search Committee Meeting Tuesday April 21",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meeting-tuesday-april-21/"
+        },
+        {
+          "path": "/notice-of-search-committee-meeting-tuesday-may-12/",
+          "title": "Notice Of Search Committee Meeting Tuesday May 12",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meeting-tuesday-may-12/"
+        },
+        {
+          "path": "/notice-of-search-committee-meeting/",
+          "title": "Notice Of Search Committee Meeting",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meeting/"
+        },
+        {
+          "path": "/notice-of-search-committee-meetings-july-20/",
+          "title": "Notice Of Search Committee Meetings July 20",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meetings-july-20/"
+        },
+        {
+          "path": "/notice-of-search-committee-meetings-july-6-9/",
+          "title": "Notice Of Search Committee Meetings July 6 9",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meetings-july-6-9/"
+        },
+        {
+          "path": "/notice-of-search-committee-meetings-june-4-5/",
+          "title": "Notice Of Search Committee Meetings June 4 5",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meetings-june-4-5/"
+        },
+        {
+          "path": "/notice-of-search-committee-meetings-november-13/",
+          "title": "Notice Of Search Committee Meetings November 13",
+          "url": "https://education.ufl.edu/notice-of-search-committee-meetings-november-13/"
+        },
+        {
+          "path": "/project-readers/",
+          "title": "Project Readers",
+          "url": "https://education.ufl.edu/project-readers/"
+        },
+        {
+          "path": "/remote-access/",
+          "title": "Remote Access",
+          "url": "https://education.ufl.edu/remote-access/"
+        },
+        {
+          "path": "/search-results/",
+          "title": "Search Results",
+          "url": "https://education.ufl.edu/search-results/"
+        },
+        {
+          "path": "/teacher-apprenticeship/",
+          "title": "Teacher Apprenticeship",
+          "url": "https://education.ufl.edu/teacher-apprenticeship/"
+        },
+        {
+          "path": "/vpn-required/",
+          "title": "Vpn Required",
+          "url": "https://education.ufl.edu/vpn-required/"
         }
       ]
     },
@@ -4633,6 +4893,11 @@
           "path": "/human-resources/",
           "title": "Human Resources",
           "url": "https://education.ufl.edu/administration/human-resources/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/administration/events/"
         }
       ]
     },
@@ -4651,6 +4916,16 @@
           "path": "/ai-in-education-fair/ai-fair-2025-full-interviews/",
           "title": "Ai Fair 2025 Full Interviews",
           "url": "https://education.ufl.edu/ai/ai-in-education-fair/ai-fair-2025-full-interviews/"
+        },
+        {
+          "path": "/",
+          "title": "Home",
+          "url": "https://education.ufl.edu/ai/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/ai/events/"
         }
       ]
     },
@@ -5152,6 +5427,21 @@
           "path": "/stay-connected/",
           "title": "Stay Connected",
           "url": "https://education.ufl.edu/alumni/stay-connected/"
+        },
+        {
+          "path": "/2026/09/14/leslie-pendleton-welcomed-back-to-the-college-of-education/",
+          "title": "Leslie Pendleton Welcomed Back to the College of Education - Alumni",
+          "url": "https://education.ufl.edu/alumni/2026/09/14/leslie-pendleton-welcomed-back-to-the-college-of-education/"
+        },
+        {
+          "path": "/2026/09/23/from-student-to-staff-one-uf-employees-journey-to-become-a-triple-gator/",
+          "title": "From student to staff: one UF employee's journey to become a triple Gator - Alumni",
+          "url": "https://education.ufl.edu/alumni/2026/09/23/from-student-to-staff-one-uf-employees-journey-to-become-a-triple-gator/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/alumni/events/"
         }
       ]
     },
@@ -5373,6 +5663,46 @@
           "path": "/related-projects/",
           "title": "Related Projects",
           "url": "https://education.ufl.edu/best-in-class/related-projects/?s="
+        },
+        {
+          "path": "/theoretical-framework/",
+          "title": "Theoretical Framework - BEST in CLASS",
+          "url": "https://education.ufl.edu/best-in-class/theoretical-framework/"
+        },
+        {
+          "path": "/about-best-in-class/",
+          "title": "About BEST in CLASS - BEST in CLASS",
+          "url": "https://education.ufl.edu/best-in-class/about-best-in-class/"
+        },
+        {
+          "path": "/benefits-of-best-in-class/",
+          "title": "Benefits of BEST in CLASS - BEST in CLASS",
+          "url": "https://education.ufl.edu/best-in-class/benefits-of-best-in-class/"
+        },
+        {
+          "path": "/implementation/",
+          "title": "Implementation - BEST in CLASS",
+          "url": "https://education.ufl.edu/best-in-class/implementation/"
+        },
+        {
+          "path": "/presentations/",
+          "title": "Presentations - BEST in CLASS",
+          "url": "https://education.ufl.edu/best-in-class/presentations/"
+        },
+        {
+          "path": "/other-media/",
+          "title": "Other Media - BEST in CLASS",
+          "url": "https://education.ufl.edu/best-in-class/other-media/"
+        },
+        {
+          "path": "/publications/",
+          "title": "Publications - BEST in CLASS",
+          "url": "https://education.ufl.edu/best-in-class/publications/"
+        },
+        {
+          "path": "/2026/04/17/hello-world/",
+          "title": "Hello world! - BEST in CLASS",
+          "url": "https://education.ufl.edu/best-in-class/2026/04/17/hello-world/"
         }
       ]
     },
@@ -5411,6 +5741,11 @@
           "path": "/tuition-and-fees/",
           "title": "Tuition And Fees",
           "url": "https://education.ufl.edu/coe-online/tuition-and-fees/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/coe-online/events/"
         }
       ]
     },
@@ -5925,6 +6260,16 @@
           "path": "/webinar/",
           "title": "Webinar",
           "url": "https://education.ufl.edu/computer-science-education/webinar/"
+        },
+        {
+          "path": "/prospective-students/online-ed-d/online-ed-d-cohort-2025/",
+          "title": "Online Ed.D. Cohort 2025 - Computer Science Education",
+          "url": "https://education.ufl.edu/computer-science-education/prospective-students/online-ed-d/online-ed-d-cohort-2025/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/computer-science-education/events/"
         }
       ]
     },
@@ -6059,6 +6404,11 @@
           "path": "/prospective-students/on-campus-ph-d/faq/",
           "title": "Faq",
           "url": "https://education.ufl.edu/counselor-education/prospective-students/on-campus-ph-d/faq/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/counselor-education/events/"
         }
       ]
     },
@@ -6168,6 +6518,11 @@
           "path": "/prospective-students/on-campus-ph-d/program-study/",
           "title": "Program Study",
           "url": "https://education.ufl.edu/curriculum-teaching/prospective-students/on-campus-ph-d/program-study/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/curriculum-teaching/events/"
         }
       ]
     },
@@ -6246,6 +6601,11 @@
           "path": "/prospective-students/phd-graduate-minor/",
           "title": "Phd Graduate Minor",
           "url": "https://education.ufl.edu/early-childhood/prospective-students/phd-graduate-minor/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/early-childhood/events/"
         }
       ]
     },
@@ -6319,6 +6679,16 @@
           "path": "/schools-society-and-policy/",
           "title": "Schools Society And Policy",
           "url": "https://education.ufl.edu/education-sciences/schools-society-and-policy/"
+        },
+        {
+          "path": "/counseling-and-human-services/",
+          "title": "Counseling and Human Services - UF Education Science",
+          "url": "https://education.ufl.edu/education-sciences/counseling-and-human-services/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/education-sciences/events/"
         }
       ]
     },
@@ -6532,6 +6902,41 @@
           "path": "/webinar-uf-ed-leadership-and-policy/",
           "title": "Webinar Uf Ed Leadership And Policy",
           "url": "https://education.ufl.edu/educational-leadership/webinar-uf-ed-leadership-and-policy/"
+        },
+        {
+          "path": "/2026/05/18/elp-program-announces-graduate-student-excellence-awardees/",
+          "title": "EL&P Program Announces Graduate Student Excellence Awardees - Educational Leadership and Policy",
+          "url": "https://education.ufl.edu/educational-leadership/2026/05/18/elp-program-announces-graduate-student-excellence-awardees/"
+        },
+        {
+          "path": "/prospective-students/online-m-ed/program-of-study/",
+          "title": "Program of Study - Educational Leadership and Policy",
+          "url": "https://education.ufl.edu/educational-leadership/prospective-students/online-m-ed/program-of-study/"
+        },
+        {
+          "path": "/2026/09/28/elp-program-convenes-education-leaders-from-across-florida-to-explore-student-success-through-cross-sector-collaboration/",
+          "title": "EL&P Program Convenes Education Leaders from Across Florida to Explore Student Success Through Cross-Sector Collaboration - Educational Leadership and Policy",
+          "url": "https://education.ufl.edu/educational-leadership/2026/09/28/elp-program-convenes-education-leaders-from-across-florida-to-explore-student-success-through-cross-sector-collaboration/"
+        },
+        {
+          "path": "/2026/10/26/uf-educational-leadership-and-policy-faculty-students-and-alumni-shine-at-national-education-law-conference/",
+          "title": "UF Educational Leadership and Policy Faculty, Students, and Alumni Shine at National Education Law Conference - Educational Leadership and Policy",
+          "url": "https://education.ufl.edu/educational-leadership/2026/10/26/uf-educational-leadership-and-policy-faculty-students-and-alumni-shine-at-national-education-law-conference/"
+        },
+        {
+          "path": "/prospective-students/online-m-ed-systems-leadership-track/program-of-study/",
+          "title": "Program of Study - Educational Leadership and Policy",
+          "url": "https://education.ufl.edu/educational-leadership/prospective-students/online-m-ed-systems-leadership-track/program-of-study/"
+        },
+        {
+          "path": "/2026/03/04/chris-curran-wins-excellence-in-educational-leadership-award/",
+          "title": "Chris Curran wins Excellence in Educational Leadership Award - Educational Leadership and Policy",
+          "url": "https://education.ufl.edu/educational-leadership/2026/03/04/chris-curran-wins-excellence-in-educational-leadership-award/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/educational-leadership/events/"
         }
       ]
     },
@@ -9630,6 +10035,706 @@
           "path": "/pre-award/research-support/resources/",
           "title": "Resources",
           "url": "https://education.ufl.edu/educational-research/pre-award/research-support/resources/"
+        },
+        {
+          "path": "/2026/07/09/submitted-proposals-june-2026/",
+          "title": "Submitted Proposals – June 2026 - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/07/09/submitted-proposals-june-2026/"
+        },
+        {
+          "path": "/2026/04/16/grant-writing-workshop-successful-narratives/",
+          "title": "Grant Writing Workshop: Successful Narratives - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/04/16/grant-writing-workshop-successful-narratives/"
+        },
+        {
+          "path": "/2026/10/14/funding-opportunity-autism-research-program-2/",
+          "title": "Funding Opportunity: Autism Research Program - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/10/14/funding-opportunity-autism-research-program-2/"
+        },
+        {
+          "path": "/2026/10/14/how-to-build-flexible-teams-for-the-new-grant-environment/",
+          "title": "How to Build Flexible Teams for the New Grant Environment - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/10/14/how-to-build-flexible-teams-for-the-new-grant-environment/"
+        },
+        {
+          "path": "/2026/10/29/funding-opportunities-gerber-foundation/",
+          "title": "Funding Opportunities: Gerber Foundation - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/10/29/funding-opportunities-gerber-foundation/"
+        },
+        {
+          "path": "/2026/10/29/funding-opportunity-simons-foundation/",
+          "title": "Funding Opportunity: Simons Foundation - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/10/29/funding-opportunity-simons-foundation/"
+        },
+        {
+          "path": "/2026/10/29/funding-opportunity-national-science-foundation/",
+          "title": "Funding Opportunity: National Science Foundation - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/10/29/funding-opportunity-national-science-foundation/"
+        },
+        {
+          "path": "/2026/10/29/funding-opportunities-amazon-web-services/",
+          "title": "Funding Opportunities: Amazon Web Services - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/10/29/funding-opportunities-amazon-web-services/"
+        },
+        {
+          "path": "/2026/10/29/funding-opportunities-institute-of-education-sciences/",
+          "title": "Funding Opportunities: Institute of Education Sciences - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/10/29/funding-opportunities-institute-of-education-sciences/"
+        },
+        {
+          "path": "/2026/10/29/grants-101-course-for-uf-faculty/",
+          "title": "Grants 101 Course for UF Faculty - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/10/29/grants-101-course-for-uf-faculty/"
+        },
+        {
+          "path": "/2026/10/29/nces-seeks-public-input-on-strategic-redesign/",
+          "title": "NCES Seeks Public Input on Strategic Redesign - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/10/29/nces-seeks-public-input-on-strategic-redesign/"
+        },
+        {
+          "path": "/2026/10/29/funding-opportunities-23/",
+          "title": "Funding Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/10/29/funding-opportunities-23/"
+        },
+        {
+          "path": "/2026/11/12/funding-opportunity-uf-ai-informatics-research-seed-fund/",
+          "title": "Funding Opportunity: UF AI & Informatics Research Seed Fund - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/11/12/funding-opportunity-uf-ai-informatics-research-seed-fund/"
+        },
+        {
+          "path": "/2026/11/12/funding-opportunity-institute-of-education-sciences-2/",
+          "title": "Funding Opportunity: Institute of Education Sciences - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/11/12/funding-opportunity-institute-of-education-sciences-2/"
+        },
+        {
+          "path": "/2026/11/12/update-from-the-spencer-foundation/",
+          "title": "Update from the Spencer Foundation - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/11/12/update-from-the-spencer-foundation/"
+        },
+        {
+          "path": "/2026/11/12/opt-in-for-funding-notices-from-uf-strategic-research-development/",
+          "title": "Opt-In for Funding Notices from UF Strategic Research Development - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/11/12/opt-in-for-funding-notices-from-uf-strategic-research-development/"
+        },
+        {
+          "path": "/2026/11/12/join-the-simpler-grants-gov-webinar/",
+          "title": "Join the Simpler.Grants.Gov Webinar - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/11/12/join-the-simpler-grants-gov-webinar/"
+        },
+        {
+          "path": "/2026/11/12/submitted-proposals-october-2026/",
+          "title": "Submitted Proposals – October 2026 - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/11/12/submitted-proposals-october-2026/"
+        },
+        {
+          "path": "/2026/11/12/newly-funded-awards-october-2026/",
+          "title": "Newly Funded Awards – October 2026 - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/11/12/newly-funded-awards-october-2026/"
+        },
+        {
+          "path": "/2026/11/12/funding-opportunities-24/",
+          "title": "Funding Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/11/12/funding-opportunities-24/"
+        },
+        {
+          "path": "/2026/11/30/william-t-grant-foundation-research-funding-opportunities/",
+          "title": "William T. Grant Foundation Research Funding Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/11/30/william-t-grant-foundation-research-funding-opportunities/"
+        },
+        {
+          "path": "/2026/11/30/nsf-funding-opportunities-for-undergraduate-stem-education/",
+          "title": "NSF Funding Opportunities for Undergraduate STEM Education - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/11/30/nsf-funding-opportunities-for-undergraduate-stem-education/"
+        },
+        {
+          "path": "/2026/11/30/office-of-naval-research-summer-faculty-research-and-sabbatical-leave-programs/",
+          "title": "Office of Naval Research Summer Faculty Research and Sabbatical Leave Programs - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/11/30/office-of-naval-research-summer-faculty-research-and-sabbatical-leave-programs/"
+        },
+        {
+          "path": "/2026/11/30/watch-coes-sevan-terzians-lecture-recording/",
+          "title": "Watch COE's Sevan Terzian's Lecture Recording - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/11/30/watch-coes-sevan-terzians-lecture-recording/"
+        },
+        {
+          "path": "/2026/11/30/final-strategic-development-lunch-learn/",
+          "title": "Final Strategic Development Lunch & Learn - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/11/30/final-strategic-development-lunch-learn/"
+        },
+        {
+          "path": "/2026/11/30/subscribe-for-funding-notices-from-uf-strategic-research-development/",
+          "title": "Subscribe for Funding Notices from UF Strategic Research Development - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/11/30/subscribe-for-funding-notices-from-uf-strategic-research-development/"
+        },
+        {
+          "path": "/2026/11/30/funding-opportunities-25/",
+          "title": "Funding Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/11/30/funding-opportunities-25/"
+        },
+        {
+          "path": "/2026/09/03/submitted-proposals-august-2026/",
+          "title": "Submitted Proposals – August 2026 - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/03/submitted-proposals-august-2026/"
+        },
+        {
+          "path": "/2026/09/03/newly-funded-awards-august-2026/",
+          "title": "Newly Funded Awards – August 2026 - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/03/newly-funded-awards-august-2026/"
+        },
+        {
+          "path": "/2026/09/02/nominations-open-for-ai-research-awards/",
+          "title": "Nominations Open for AI Research Awards - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/02/nominations-open-for-ai-research-awards/"
+        },
+        {
+          "path": "/2026/09/02/join-stls-sevan-terzian-for-time-matters-clocks-calendars-and-american-schools/",
+          "title": "Join STL's Sevan Terzian for \"Time Matters: Clocks, Calendars, and American Schools\" - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/02/join-stls-sevan-terzian-for-time-matters-clocks-calendars-and-american-schools/"
+        },
+        {
+          "path": "/2026/09/17/funding-opportunity-uf-rosf/",
+          "title": "Funding Opportunity: UF ROSF - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/17/funding-opportunity-uf-rosf/"
+        },
+        {
+          "path": "/2026/09/17/funding-opportunity-american-council-of-learned-societies-acls/",
+          "title": "Funding Opportunity: American Council of Learned Societies (ACLS) - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/17/funding-opportunity-american-council-of-learned-societies-acls/"
+        },
+        {
+          "path": "/2026/09/17/funding-opportunity-honda-usa-foundation/",
+          "title": "Funding Opportunity: Honda USA Foundation - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/17/funding-opportunity-honda-usa-foundation/"
+        },
+        {
+          "path": "/2026/09/17/funding-opportunity-autism-research-program/",
+          "title": "Funding Opportunity: Autism Research Program - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/17/funding-opportunity-autism-research-program/"
+        },
+        {
+          "path": "/2026/09/17/ufs-2026-fall-research-expo/",
+          "title": "UF's 2026 Fall Research Expo - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/17/ufs-2026-fall-research-expo/"
+        },
+        {
+          "path": "/2026/09/17/ufs-national-postdoctoral-appreciation-week/",
+          "title": "UF's National Postdoctoral Appreciation Week - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/17/ufs-national-postdoctoral-appreciation-week/"
+        },
+        {
+          "path": "/2026/09/17/freelance-academic-editor-and-writing-coach-available/",
+          "title": "Freelance Academic Editor and Writing Coach Available - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/17/freelance-academic-editor-and-writing-coach-available/"
+        },
+        {
+          "path": "/2026/09/17/funding-opportunities-20/",
+          "title": "Funding Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/17/funding-opportunities-20/"
+        },
+        {
+          "path": "/2026/09/30/new-protocol-for-limited-submissions/",
+          "title": "New Protocol for Limited Submissions - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/30/new-protocol-for-limited-submissions/"
+        },
+        {
+          "path": "/2026/09/30/funding-opportunities-nsf/",
+          "title": "Funding Opportunities: NSF - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/30/funding-opportunities-nsf/"
+        },
+        {
+          "path": "/2026/09/30/funding-opportunity-pcori/",
+          "title": "Funding Opportunity: PCORI - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/30/funding-opportunity-pcori/"
+        },
+        {
+          "path": "/2026/09/30/funding-opportunity-department-of-justice/",
+          "title": "Funding Opportunities: Department of Justice - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/30/funding-opportunity-department-of-justice/"
+        },
+        {
+          "path": "/2026/09/30/collaborate-with-the-uf-institute-on-aging/",
+          "title": "Collaborate with the UF Institute on Aging - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/30/collaborate-with-the-uf-institute-on-aging/"
+        },
+        {
+          "path": "/2026/09/30/florida-association-of-teacher-educators-fate-annual-conference/",
+          "title": "Florida Association of Teacher Educators (FATE) Annual Conference - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/30/florida-association-of-teacher-educators-fate-annual-conference/"
+        },
+        {
+          "path": "/2026/09/30/funding-opportunities-21/",
+          "title": "Funding Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/30/funding-opportunities-21/"
+        },
+        {
+          "path": "/2026/10/14/save-the-dates-2026-2027-oer-events-4/",
+          "title": "Save the Dates: 2026-2027 OER Events - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/10/14/save-the-dates-2026-2027-oer-events-4/"
+        },
+        {
+          "path": "/2026/10/14/understanding-nihs-unified-funding-strategy/",
+          "title": "Understanding NIH’s Unified Funding Strategy - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/10/14/understanding-nihs-unified-funding-strategy/"
+        },
+        {
+          "path": "/2026/10/14/lunch-learn-corporate-compliance-ethics/",
+          "title": "Lunch & Learn: Corporate Compliance & Ethics - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/10/14/lunch-learn-corporate-compliance-ethics/"
+        },
+        {
+          "path": "/2026/10/14/funding-opportunities-22/",
+          "title": "Funding Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/10/14/funding-opportunities-22/"
+        },
+        {
+          "path": "/2026/10/14/submitted-proposals-september-2026/",
+          "title": "Submitted Proposals – September 2026 - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/10/14/submitted-proposals-september-2026/"
+        },
+        {
+          "path": "/2026/10/14/newly-funded-awards-september-2026/",
+          "title": "Newly Funded Awards – September 2026 - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/10/14/newly-funded-awards-september-2026/"
+        },
+        {
+          "path": "/2026/07/09/funding-opportunity-nsf-iuse-edu/",
+          "title": "Funding Opportunity: NSF IUSE: EDU - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/07/09/funding-opportunity-nsf-iuse-edu/"
+        },
+        {
+          "path": "/2026/07/22/funding-opportunity-nih-directors-new-innovator-award/",
+          "title": "Funding Opportunity: NIH Director's New Innovator Award - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/07/22/funding-opportunity-nih-directors-new-innovator-award/"
+        },
+        {
+          "path": "/2026/07/22/funding-opportunity-nih-directors-pioneer-award/",
+          "title": "Funding Opportunity: NIH Director's Pioneer Award - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/07/22/funding-opportunity-nih-directors-pioneer-award/"
+        },
+        {
+          "path": "/2026/08/05/applications-open-canada-us-fulbright-program/",
+          "title": "Applications Open: Canada-US Fulbright Program - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/08/05/applications-open-canada-us-fulbright-program/"
+        },
+        {
+          "path": "/2026/08/05/applications-open-uf-clinical-and-translational-science-cts-pilot/",
+          "title": "Applications Open: UF Clinical and Translational Science (CTS) Pilot - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/08/05/applications-open-uf-clinical-and-translational-science-cts-pilot/"
+        },
+        {
+          "path": "/2026/08/05/ai-research-awards-and-ai-days-opportunities/",
+          "title": "AI Research Awards and AI Days Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/08/05/ai-research-awards-and-ai-days-opportunities/"
+        },
+        {
+          "path": "/2026/08/05/inside-the-federal-keywords-that-canceled-billions-in-research-funding/",
+          "title": "Inside the Federal Keywords that Canceled Billions in Research Funding - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/08/05/inside-the-federal-keywords-that-canceled-billions-in-research-funding/"
+        },
+        {
+          "path": "/2026/08/05/changes-to-nih-data-sharing-and-management-policies/",
+          "title": "Changes to NIH Data Sharing and Management Policies - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/08/05/changes-to-nih-data-sharing-and-management-policies/"
+        },
+        {
+          "path": "/2026/08/05/funding-opportunities-17/",
+          "title": "Funding Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/08/05/funding-opportunities-17/"
+        },
+        {
+          "path": "/2026/08/05/submitted-proposals-july-2026/",
+          "title": "Submitted Proposals – July 2026 - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/08/05/submitted-proposals-july-2026/"
+        },
+        {
+          "path": "/2026/08/05/newly-funded-awards-july-2026/",
+          "title": "Newly Funded Awards – July 2026 - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/08/05/newly-funded-awards-july-2026/"
+        },
+        {
+          "path": "/2026/08/20/27864/",
+          "title": "- Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/08/20/27864/"
+        },
+        {
+          "path": "/2026/08/20/funding-opportunity-panorama-global/",
+          "title": "Funding Opportunity: Panorama Global - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/08/20/funding-opportunity-panorama-global/"
+        },
+        {
+          "path": "/2026/08/20/funding-opportunity-administration-for-children-and-families/",
+          "title": "Funding Opportunity: Administration for Children and Families - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/08/20/funding-opportunity-administration-for-children-and-families/"
+        },
+        {
+          "path": "/2026/08/20/funding-opportunity-nsfs-ai-focused-programs/",
+          "title": "Funding Opportunity: NSF's AI-Focused Programs - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/08/20/funding-opportunity-nsfs-ai-focused-programs/"
+        },
+        {
+          "path": "/2026/08/20/university-of-florida-2026-fall-research-expo/",
+          "title": "University of Florida 2026 Fall Research Expo - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/08/20/university-of-florida-2026-fall-research-expo/"
+        },
+        {
+          "path": "/2026/08/20/free-spss-training-course-for-uf-faculty-staff-and-graduate-students/",
+          "title": "Free SPSS Training Course for UF Faculty, Staff, and Graduate Students - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/08/20/free-spss-training-course-for-uf-faculty-staff-and-graduate-students/"
+        },
+        {
+          "path": "/2026/08/20/information-on-required-research-security-training/",
+          "title": "Information on Required Research Security Training - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/08/20/information-on-required-research-security-training/"
+        },
+        {
+          "path": "/2026/08/20/nihs-unified-funding-strategy/",
+          "title": "NIH's Unified Funding Strategy - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/08/20/nihs-unified-funding-strategy/"
+        },
+        {
+          "path": "/2026/08/20/nih-replaces-letters-of-support/",
+          "title": "NIH Replaces Letters of Support - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/08/20/nih-replaces-letters-of-support/"
+        },
+        {
+          "path": "/2026/08/20/funding-opportunities-18/",
+          "title": "Funding Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/08/20/funding-opportunities-18/"
+        },
+        {
+          "path": "/2026/09/02/visiting-scholar-fernando-torre-to-present-engineering-education-seminar/",
+          "title": "Visiting Scholar Fernando Torre to Present Engineering Education Seminar - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/02/visiting-scholar-fernando-torre-to-present-engineering-education-seminar/"
+        },
+        {
+          "path": "/2026/09/02/lunch-learn-series-strengthen-your-research-at-uf/",
+          "title": "Lunch & Learn Series: Strengthen Your Research at UF - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/02/lunch-learn-series-strengthen-your-research-at-uf/"
+        },
+        {
+          "path": "/2026/09/02/attend-nih-advisory-council-meetings/",
+          "title": "Attend NIH Advisory Council Meetings - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/02/attend-nih-advisory-council-meetings/"
+        },
+        {
+          "path": "/2026/09/02/new-ies-report-on-research-evidence-use-and-capacity/",
+          "title": "New IES Report on Research Evidence Use and Capacity - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/02/new-ies-report-on-research-evidence-use-and-capacity/"
+        },
+        {
+          "path": "/2026/09/02/nih-guidance-on-the-multiple-pd-pi-model/",
+          "title": "NIH Guidance on the Multiple PD/PI Model - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/02/nih-guidance-on-the-multiple-pd-pi-model/"
+        },
+        {
+          "path": "/2026/09/02/funding-opportunities-19/",
+          "title": "Funding Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/02/funding-opportunities-19/"
+        },
+        {
+          "path": "/2026/09/17/join-stls-sevan-terzian-for-time-matters-clocks-calendars-and-american-schools-2/",
+          "title": "Join STL's Sevan Terzian for \"Time Matters: Clocks, Calendars, and American Schools\" - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/09/17/join-stls-sevan-terzian-for-time-matters-clocks-calendars-and-american-schools-2/"
+        },
+        {
+          "path": "/2026/06/11/improvements-to-oer-services/",
+          "title": "Improvements to OER Services - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/06/11/improvements-to-oer-services/"
+        },
+        {
+          "path": "/2026/06/11/resources-from-a-1b-grant-writing-consultant/",
+          "title": "Resources from a $1B Grant-Writing Consultant - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/06/11/resources-from-a-1b-grant-writing-consultant/"
+        },
+        {
+          "path": "/2026/06/11/career-webinar-hosted-by-nsf/",
+          "title": "CAREER Webinar Hosted by NSF - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/06/11/career-webinar-hosted-by-nsf/"
+        },
+        {
+          "path": "/2026/06/11/funding-opportunity-us-doe/",
+          "title": "Funding Opportunity: US DOE - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/06/11/funding-opportunity-us-doe/"
+        },
+        {
+          "path": "/2026/06/11/funding-opportunity-william-t-grant-foundation-2/",
+          "title": "Funding Opportunity: William T. Grant Foundation - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/06/11/funding-opportunity-william-t-grant-foundation-2/"
+        },
+        {
+          "path": "/2026/06/25/federal-funding-for-autism-research/",
+          "title": "Federal Funding for Autism Research - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/06/25/federal-funding-for-autism-research/"
+        },
+        {
+          "path": "/2026/06/25/federally-mandated-research-security-training-requirement/",
+          "title": "Federally Mandated Research Security Training Requirement - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/06/25/federally-mandated-research-security-training-requirement/"
+        },
+        {
+          "path": "/2026/06/25/a-new-era-for-grants-gov/",
+          "title": "A New Era for Grants.gov - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/06/25/a-new-era-for-grants-gov/"
+        },
+        {
+          "path": "/2026/06/25/enhance-your-teaching-with-uf-ai-teaching-explorers/",
+          "title": "Enhance Your Teaching with UF AI Teaching Explorers - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/06/25/enhance-your-teaching-with-uf-ai-teaching-explorers/"
+        },
+        {
+          "path": "/2026/06/25/lunch-learn-ada-compliance/",
+          "title": "Lunch & Learn: ADA Compliance - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/06/25/lunch-learn-ada-compliance/"
+        },
+        {
+          "path": "/2026/06/25/funding-opportunities-14/",
+          "title": "Funding Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/06/25/funding-opportunities-14/"
+        },
+        {
+          "path": "/2026/07/09/tips-to-sustain-research-growth-in-todays-funding-environment/",
+          "title": "Tips to Sustain Research Growth in Today's Funding Environment - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/07/09/tips-to-sustain-research-growth-in-todays-funding-environment/"
+        },
+        {
+          "path": "/2026/07/09/education-insights-recap-of-the-2026-legislative-session/",
+          "title": "Education Insights: Recap of the 2026 Legislative Session - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/07/09/education-insights-recap-of-the-2026-legislative-session/"
+        },
+        {
+          "path": "/2026/07/09/funding-opportunities-pcori-3/",
+          "title": "Funding Opportunities: PCORI - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/07/09/funding-opportunities-pcori-3/"
+        },
+        {
+          "path": "/2026/07/09/funding-opportunity-william-t-grant-foundation-3/",
+          "title": "Funding Opportunity: William T. Grant Foundation - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/07/09/funding-opportunity-william-t-grant-foundation-3/"
+        },
+        {
+          "path": "/2026/07/09/funding-opportunity-ai-focused-teaching-and-research-5/",
+          "title": "Funding Opportunity: AI-Focused Teaching and Research - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/07/09/funding-opportunity-ai-focused-teaching-and-research-5/"
+        },
+        {
+          "path": "/2026/07/09/funding-opportunities-15/",
+          "title": "Funding Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/07/09/funding-opportunities-15/"
+        },
+        {
+          "path": "/2026/07/09/newly-funded-awards-june-2026/",
+          "title": "Newly Funded Awards – June 2026 - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/07/09/newly-funded-awards-june-2026/"
+        },
+        {
+          "path": "/2026/07/22/funding-opportunity-mitsubishi-electric-america-foundation-2/",
+          "title": "Funding Opportunity: Mitsubishi Electric America Foundation - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/07/22/funding-opportunity-mitsubishi-electric-america-foundation-2/"
+        },
+        {
+          "path": "/2026/07/22/teaching-support-for-new-faculty/",
+          "title": "Teaching Support for New Faculty - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/07/22/teaching-support-for-new-faculty/"
+        },
+        {
+          "path": "/2026/07/22/resources-from-a-1b-grant-writing-consultant-2/",
+          "title": "Resources from a $1B Grant-Writing Consultant - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/07/22/resources-from-a-1b-grant-writing-consultant-2/"
+        },
+        {
+          "path": "/2026/07/22/funding-opportunities-16/",
+          "title": "Funding Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/07/22/funding-opportunities-16/"
+        },
+        {
+          "path": "/2026/04/30/nsf-seeks-input-on-k-12-education/",
+          "title": "NSF Seeks Input on K-12 Education - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/04/30/nsf-seeks-input-on-k-12-education/"
+        },
+        {
+          "path": "/2026/04/30/workshop-for-seeking-non-traditional-funding/",
+          "title": "Workshop for Seeking Non-Traditional Funding - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/04/30/workshop-for-seeking-non-traditional-funding/"
+        },
+        {
+          "path": "/2026/04/30/new-uf-acceptable-data-use-policy/",
+          "title": "New UF Acceptable Data Use Policy - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/04/30/new-uf-acceptable-data-use-policy/"
+        },
+        {
+          "path": "/2026/05/14/funding-opportunity-gladys-brooks-foundation-2/",
+          "title": "Funding Opportunity: Gladys Brooks Foundation - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/05/14/funding-opportunity-gladys-brooks-foundation-2/"
+        },
+        {
+          "path": "/2026/05/14/funding-opportunities-pcori/",
+          "title": "Funding Opportunities: PCORI - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/05/14/funding-opportunities-pcori/"
+        },
+        {
+          "path": "/2026/05/14/funding-opportunity-institute-of-education-sciences/",
+          "title": "Funding Opportunity: Institute of Education Sciences - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/05/14/funding-opportunity-institute-of-education-sciences/"
+        },
+        {
+          "path": "/2026/05/14/changes-to-nsf-data-management-and-sharing-plan/",
+          "title": "Changes to NSF Data Management and Sharing Plan - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/05/14/changes-to-nsf-data-management-and-sharing-plan/"
+        },
+        {
+          "path": "/2026/05/14/workshop-for-seeking-non-traditional-funding-today/",
+          "title": "Workshop for Seeking Non-Traditional Funding TODAY - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/05/14/workshop-for-seeking-non-traditional-funding-today/"
+        },
+        {
+          "path": "/2026/05/14/funding-opportunity-ai-focused-teaching-and-research-4/",
+          "title": "Funding Opportunity: AI-Focused Teaching and Research - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/05/14/funding-opportunity-ai-focused-teaching-and-research-4/"
+        },
+        {
+          "path": "/2026/05/14/funding-opportunities-11/",
+          "title": "Funding Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/05/14/funding-opportunities-11/"
+        },
+        {
+          "path": "/2026/05/14/submitted-proposals-april-2026/",
+          "title": "Submitted Proposals – April 2026 - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/05/14/submitted-proposals-april-2026/"
+        },
+        {
+          "path": "/2026/05/14/newly-funded-awards-april-2026/",
+          "title": "Newly Funded Awards – April 2026 - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/05/14/newly-funded-awards-april-2026/"
+        },
+        {
+          "path": "/2026/05/28/funding-opportunity-spencer-foundation/",
+          "title": "Funding Opportunity: Spencer Foundation - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/05/28/funding-opportunity-spencer-foundation/"
+        },
+        {
+          "path": "/2026/05/28/funding-opportunities-russell-sage-foundation/",
+          "title": "Funding Opportunities: Russell Sage Foundation - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/05/28/funding-opportunities-russell-sage-foundation/"
+        },
+        {
+          "path": "/2026/05/28/funding-opportunity-mitsubishi-electric-america-foundation/",
+          "title": "Funding Opportunity: Mitsubishi Electric America Foundation - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/05/28/funding-opportunity-mitsubishi-electric-america-foundation/"
+        },
+        {
+          "path": "/2026/05/28/reinforcing-nihs-continued-commitment-to-fundamental-research/",
+          "title": "Reinforcing NIH’s Continued Commitment to Fundamental Research - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/05/28/reinforcing-nihs-continued-commitment-to-fundamental-research/"
+        },
+        {
+          "path": "/2026/05/28/nih-launches-initiative-to-streamline-applications/",
+          "title": "NIH Launches Initiative to Streamline Applications - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/05/28/nih-launches-initiative-to-streamline-applications/"
+        },
+        {
+          "path": "/2026/05/28/an-update-on-the-grants-and-education-research-landscape/",
+          "title": "An Update on the Grants and Education Research Landscape - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/05/28/an-update-on-the-grants-and-education-research-landscape/"
+        },
+        {
+          "path": "/2026/05/28/funding-opportunities-12/",
+          "title": "Funding Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/05/28/funding-opportunities-12/"
+        },
+        {
+          "path": "/2026/06/11/funding-opportunity-nsf-techaccess-2/",
+          "title": "Funding Opportunity: NSF TechAccess - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/06/11/funding-opportunity-nsf-techaccess-2/"
+        },
+        {
+          "path": "/2026/06/11/funding-opportunity-uf-supported-research-dissemination/",
+          "title": "Funding Opportunity: UF-Supported Research Dissemination - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/06/11/funding-opportunity-uf-supported-research-dissemination/"
+        },
+        {
+          "path": "/2026/06/11/funding-opportunities-pcori-2/",
+          "title": "Funding Opportunities: PCORI - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/06/11/funding-opportunities-pcori-2/"
+        },
+        {
+          "path": "/2026/06/11/funding-opportunities-13/",
+          "title": "Funding Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/06/11/funding-opportunities-13/"
+        },
+        {
+          "path": "/2026/06/11/submitted-proposals-may-2026/",
+          "title": "Submitted Proposals – May 2026 - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/06/11/submitted-proposals-may-2026/"
+        },
+        {
+          "path": "/2026/06/11/newly-funded-awards-may-2026/",
+          "title": "Newly Funded Awards – May 2026 - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/06/11/newly-funded-awards-may-2026/"
+        },
+        {
+          "path": "/2026/04/16/research-strategy-lunch-and-learn-today-white-papers/",
+          "title": "Research Strategy Lunch and Learn TODAY: White Papers - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/04/16/research-strategy-lunch-and-learn-today-white-papers/"
+        },
+        {
+          "path": "/2026/04/16/nsf-webinar-techaccess-ai-ready-america/",
+          "title": "NSF Webinar: TechAccess: AI-Ready America - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/04/16/nsf-webinar-techaccess-ai-ready-america/"
+        },
+        {
+          "path": "/2026/04/16/nsf-career-workshop-2/",
+          "title": "NSF CAREER Workshop - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/04/16/nsf-career-workshop-2/"
+        },
+        {
+          "path": "/2026/04/16/uf-research-security-trainings/",
+          "title": "UF Research Security Trainings - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/04/16/uf-research-security-trainings/"
+        },
+        {
+          "path": "/2026/04/16/funding-opportunity-ai-focused-teaching-and-research-3/",
+          "title": "Funding Opportunity: AI-Focused Teaching and Research - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/04/16/funding-opportunity-ai-focused-teaching-and-research-3/"
+        },
+        {
+          "path": "/2026/04/16/funding-opportunity-gladys-brooks-foundation/",
+          "title": "Funding Opportunity: Gladys Brooks Foundation - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/04/16/funding-opportunity-gladys-brooks-foundation/"
+        },
+        {
+          "path": "/2026/04/16/how-to-secure-uf-seed-funding-2/",
+          "title": "How to Secure UF Seed Funding - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/04/16/how-to-secure-uf-seed-funding-2/"
+        },
+        {
+          "path": "/2026/04/16/funding-opportunities-9/",
+          "title": "Funding Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/04/16/funding-opportunities-9/"
+        },
+        {
+          "path": "/2026/04/30/funding-opportunity-william-t-grant-foundation/",
+          "title": "Funding Opportunity: William T. Grant Foundation - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/04/30/funding-opportunity-william-t-grant-foundation/"
+        },
+        {
+          "path": "/2026/04/30/how-to-secure-uf-seed-funding-3/",
+          "title": "How to Secure UF Seed Funding - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/04/30/how-to-secure-uf-seed-funding-3/"
+        },
+        {
+          "path": "/2026/04/30/nsf-career-workshop-3/",
+          "title": "NSF CAREER Workshop - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/04/30/nsf-career-workshop-3/"
+        },
+        {
+          "path": "/2026/04/30/funding-opportunities-10/",
+          "title": "Funding Opportunities - Office of Educational Research",
+          "url": "https://education.ufl.edu/educational-research/2026/04/30/funding-opportunities-10/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/educational-research/events/"
         }
       ]
     },
@@ -10653,6 +11758,11 @@
           "path": "/prospective-students/undergraduate-minor/",
           "title": "Undergraduate Minor",
           "url": "https://education.ufl.edu/educational-technology/prospective-students/undergraduate-minor/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/educational-technology/events/"
         }
       ]
     },
@@ -10681,6 +11791,11 @@
           "path": "/university-council-on-teacher-education-ucote/",
           "title": "University Council On Teacher Education Ucote",
           "url": "https://education.ufl.edu/educator-quality/university-council-on-teacher-education-ucote/?s="
+        },
+        {
+          "path": "/title-ii/",
+          "title": "Title Ii",
+          "url": "https://education.ufl.edu/educator-quality/title-ii/"
         }
       ]
     },
@@ -10724,6 +11839,11 @@
           "path": "/prospective-students/elementary-online/",
           "title": "Elementary Online",
           "url": "https://education.ufl.edu/elementary-education/prospective-students/elementary-online/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/elementary-education/events/"
         }
       ]
     },
@@ -10880,6 +12000,16 @@
           "path": "/team/",
           "title": "Team",
           "url": "https://education.ufl.edu/english-education/team/"
+        },
+        {
+          "path": "/prospective-students/undergraduate-minor-in-secondary-english-language-arts-education/",
+          "title": "Undergraduate Minor in Secondary English Language Arts Education - English Education",
+          "url": "https://education.ufl.edu/english-education/prospective-students/undergraduate-minor-in-secondary-english-language-arts-education/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/english-education/events/"
         }
       ]
     },
@@ -11343,6 +12473,111 @@
           "path": "/training/",
           "title": "Training",
           "url": "https://education.ufl.edu/eprc/training/"
+        },
+        {
+          "path": "/2026/11/05/research-report-an-overview-of-school-discipline-arrests-and-other-responses-to-behavior/",
+          "title": "Research Report: An Overview of School Discipline, Arrests, and Other Responses to Behavior - Education Policy Research Center",
+          "url": "https://education.ufl.edu/eprc/2026/11/05/research-report-an-overview-of-school-discipline-arrests-and-other-responses-to-behavior/"
+        },
+        {
+          "path": "/faculty-and-researchers/tuuli-robinson/",
+          "title": "Tuuli Robinson - Education Policy Research Center",
+          "url": "https://education.ufl.edu/eprc/faculty-and-researchers/tuuli-robinson/"
+        },
+        {
+          "path": "/faculty-and-researchers/elizabeth-huffaker/",
+          "title": "Elizabeth Huffaker - Education Policy Research Center",
+          "url": "https://education.ufl.edu/eprc/faculty-and-researchers/elizabeth-huffaker/"
+        },
+        {
+          "path": "/faculty-and-researchers/briana-bivens/",
+          "title": "Briana Bivens - Education Policy Research Center",
+          "url": "https://education.ufl.edu/eprc/faculty-and-researchers/briana-bivens/"
+        },
+        {
+          "path": "/faculty-and-researchers/zyrashae-smith-onyewu/",
+          "title": "Zyrashae Smith-Onyewu - Education Policy Research Center",
+          "url": "https://education.ufl.edu/eprc/faculty-and-researchers/zyrashae-smith-onyewu/"
+        },
+        {
+          "path": "/faculty-and-researchers/sooji-kim/",
+          "title": "Sooji Kim - Education Policy Research Center",
+          "url": "https://education.ufl.edu/eprc/faculty-and-researchers/sooji-kim/"
+        },
+        {
+          "path": "/floridas-teacher-workforce/",
+          "title": "Florida's Teacher Workforce Research Brief Series - Education Policy Research Center",
+          "url": "https://education.ufl.edu/eprc/floridas-teacher-workforce/"
+        },
+        {
+          "path": "/faculty-and-researchers/jiaxin-jessie-wang/",
+          "title": "Jiaxin Jessie Wang - Education Policy Research Center",
+          "url": "https://education.ufl.edu/eprc/faculty-and-researchers/jiaxin-jessie-wang/"
+        },
+        {
+          "path": "/2026/10/21/a-profession-in-transition-floridas-public-school-teacher-workforce-at-a-crossroads/",
+          "title": "A Profession in Transition: Florida’s Public School Teacher Workforce at a Crossroads - Education Policy Research Center",
+          "url": "https://education.ufl.edu/eprc/2026/10/21/a-profession-in-transition-floridas-public-school-teacher-workforce-at-a-crossroads/"
+        },
+        {
+          "path": "/2026/10/22/technical-appendix/",
+          "title": "Technical Appendix - Education Policy Research Center",
+          "url": "https://education.ufl.edu/eprc/2026/10/22/technical-appendix/"
+        },
+        {
+          "path": "/2026/10/22/the-new-teacher-pipeline-in-florida-who-enters-and-who-stays/",
+          "title": "The New Teacher Pipeline in Florida: Who Enters and Who Stays? - Education Policy Research Center",
+          "url": "https://education.ufl.edu/eprc/2026/10/22/the-new-teacher-pipeline-in-florida-who-enters-and-who-stays/"
+        },
+        {
+          "path": "/2026/10/22/floridas-public-school-teacher-salaries-in-context-trends-by-experience-level/",
+          "title": "Florida's Public School Teacher Salaries in Context: Trends by Experience Level - Education Policy Research Center",
+          "url": "https://education.ufl.edu/eprc/2026/10/22/floridas-public-school-teacher-salaries-in-context-trends-by-experience-level/"
+        },
+        {
+          "path": "/2026/10/22/the-road-ahead-implications-for-floridas-teacher-workforce/",
+          "title": "The Road Ahead: Implications for Florida’s Teacher Workforce - Education Policy Research Center",
+          "url": "https://education.ufl.edu/eprc/2026/10/22/the-road-ahead-implications-for-floridas-teacher-workforce/"
+        },
+        {
+          "path": "/2026/10/22/who-stands-at-the-front-of-the-classroom-teacher-qualifications-in-florida-public-schools-since-the-pandemic/",
+          "title": "Who Stands at the Front of the Classroom? Teacher Qualifications in Florida Public Schools Since the Pandemic - Education Policy Research Center",
+          "url": "https://education.ufl.edu/eprc/2026/10/22/who-stands-at-the-front-of-the-classroom-teacher-qualifications-in-florida-public-schools-since-the-pandemic/"
+        },
+        {
+          "path": "/2026/10/21/teacher-mobility-in-floridas-public-schools-trends-and-variation-across-teachers-and-schools/",
+          "title": "Teacher Mobility in Florida’s Public Schools: Trends and Variation Across Teachers and Schools - Education Policy Research Center",
+          "url": "https://education.ufl.edu/eprc/2026/10/21/teacher-mobility-in-floridas-public-schools-trends-and-variation-across-teachers-and-schools/"
+        },
+        {
+          "path": "/2026/10/22/who-teaches-in-rural-florida-teacher-characteristics-mobility-and-school-context/",
+          "title": "Who Teaches in Rural Florida? Teacher Characteristics, Mobility, and School Context - Education Policy Research Center",
+          "url": "https://education.ufl.edu/eprc/2026/10/22/who-teaches-in-rural-florida-teacher-characteristics-mobility-and-school-context/"
+        },
+        {
+          "path": "/2026/10/22/a-profile-of-floridas-public-school-teacher-workforce/",
+          "title": "A Profile of Florida's Public School Teacher Workforce - Education Policy Research Center",
+          "url": "https://education.ufl.edu/eprc/2026/10/22/a-profile-of-floridas-public-school-teacher-workforce/"
+        },
+        {
+          "path": "/event/education-policy-brown-bag-dr-dennis-kramer/",
+          "title": "Education Policy Brown Bag Dr Dennis Kramer",
+          "url": "https://education.ufl.edu/eprc/event/education-policy-brown-bag-dr-dennis-kramer/"
+        },
+        {
+          "path": "/event/education-policy-seminar-series-dr-lindsay-c-page/",
+          "title": "Education Policy Seminar Series Dr Lindsay C Page",
+          "url": "https://education.ufl.edu/eprc/event/education-policy-seminar-series-dr-lindsay-c-page/"
+        },
+        {
+          "path": "/event/education-policy-seminar-series-fall-2019/",
+          "title": "Education Policy Seminar Series Fall 2019",
+          "url": "https://education.ufl.edu/eprc/event/education-policy-seminar-series-fall-2019/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/eprc/events/"
         }
       ]
     },
@@ -11381,6 +12616,46 @@
           "path": "/testimonials/",
           "title": "Testimonials",
           "url": "https://education.ufl.edu/esol/testimonials/"
+        },
+        {
+          "path": "/prospective-students/",
+          "title": "Prospective Students - ESOL/Bilingual Education",
+          "url": "https://education.ufl.edu/esol/prospective-students/"
+        },
+        {
+          "path": "/program-highlights/",
+          "title": "Program Highlights - ESOL/Bilingual Education",
+          "url": "https://education.ufl.edu/esol/program-highlights/"
+        },
+        {
+          "path": "/faculty/",
+          "title": "Program Faculty - ESOL/Bilingual Education",
+          "url": "https://education.ufl.edu/esol/faculty/"
+        },
+        {
+          "path": "/prospective-students/on-campus-ph-d/",
+          "title": "On-campus Ph.D - ESOL/Bilingual Education",
+          "url": "https://education.ufl.edu/esol/prospective-students/on-campus-ph-d/"
+        },
+        {
+          "path": "/prospective-students/on-campus-ed-s/",
+          "title": "On-campus Ed.S - ESOL/Bilingual Education",
+          "url": "https://education.ufl.edu/esol/prospective-students/on-campus-ed-s/"
+        },
+        {
+          "path": "/prospective-students/on-campus-m-a-e/",
+          "title": "On-campus M.A.E - ESOL/Bilingual Education",
+          "url": "https://education.ufl.edu/esol/prospective-students/on-campus-m-a-e/"
+        },
+        {
+          "path": "/prospective-students/on-campus-m-ed/",
+          "title": "On-campus M.Ed. - ESOL/Bilingual Education",
+          "url": "https://education.ufl.edu/esol/prospective-students/on-campus-m-ed/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/esol/events/"
         }
       ]
     },
@@ -11479,6 +12754,11 @@
           "path": "/work/online-dyslexia-certificate/",
           "title": "Online Dyslexia Certificate",
           "url": "https://education.ufl.edu/etc/work/online-dyslexia-certificate/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/etc/events/"
         }
       ]
     },
@@ -12097,6 +13377,76 @@
           "path": "/zyrashae-smith-onyewu/",
           "title": "Zyrashae Smith Onyewu",
           "url": "https://education.ufl.edu/faculty/zyrashae-smith-onyewu/"
+        },
+        {
+          "path": "/jennifer-kent/",
+          "title": "Jennifer Kent - Faculty",
+          "url": "https://education.ufl.edu/faculty/jennifer-kent/"
+        },
+        {
+          "path": "/john-l-cooley/",
+          "title": "John L. Cooley - Faculty",
+          "url": "https://education.ufl.edu/faculty/john-l-cooley/"
+        },
+        {
+          "path": "/valentina-contesse/",
+          "title": "Valentina Contesse - Faculty",
+          "url": "https://education.ufl.edu/faculty/valentina-contesse/"
+        },
+        {
+          "path": "/bradley-minotti/",
+          "title": "Bradley Minotti - Faculty",
+          "url": "https://education.ufl.edu/faculty/bradley-minotti/"
+        },
+        {
+          "path": "/ilrang-lee/",
+          "title": "Ilrang Lee - Faculty",
+          "url": "https://education.ufl.edu/faculty/ilrang-lee/"
+        },
+        {
+          "path": "/tessa-nelson-neigum/",
+          "title": "Tessa Nelson-Neigum - Faculty",
+          "url": "https://education.ufl.edu/faculty/tessa-nelson-neigum/"
+        },
+        {
+          "path": "/katie-scarlett-lane-pelton/",
+          "title": "Katie Scarlett Lane Pelton - Faculty",
+          "url": "https://education.ufl.edu/faculty/katie-scarlett-lane-pelton/"
+        },
+        {
+          "path": "/jiaxin-jessie-wang/",
+          "title": "Jiaxin Jessie Wang - Faculty",
+          "url": "https://education.ufl.edu/faculty/jiaxin-jessie-wang/"
+        },
+        {
+          "path": "/kelly-whalon/",
+          "title": "Kelly Whalon - Faculty",
+          "url": "https://education.ufl.edu/faculty/kelly-whalon/"
+        },
+        {
+          "path": "/ayca-fackler/",
+          "title": "Ayça Fackler - Faculty",
+          "url": "https://education.ufl.edu/faculty/ayca-fackler/"
+        },
+        {
+          "path": "/nathaniel-fackler/",
+          "title": "Nathaniel Fackler - Faculty",
+          "url": "https://education.ufl.edu/faculty/nathaniel-fackler/"
+        },
+        {
+          "path": "/colleen-m-kollasch/",
+          "title": "Colleen M. Kollasch - Faculty",
+          "url": "https://education.ufl.edu/faculty/colleen-m-kollasch/"
+        },
+        {
+          "path": "/marina-basu/",
+          "title": "Marina Basu - Faculty",
+          "url": "https://education.ufl.edu/faculty/marina-basu/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/faculty/events/"
         }
       ]
     },
@@ -13144,6 +14494,21 @@
           "path": "/staff/",
           "title": "Staff",
           "url": "https://education.ufl.edu/hdose/staff/"
+        },
+        {
+          "path": "/2026/10/06/hdose-celebrates-its-2026-faculty-excellence-award-recipients/",
+          "title": "HDOSE Celebrates Its 2026 Faculty Excellence Award Recipients - School of Human Development and Organizational Studies in Education (HDOSE)",
+          "url": "https://education.ufl.edu/hdose/2026/10/06/hdose-celebrates-its-2026-faculty-excellence-award-recipients/"
+        },
+        {
+          "path": "/2026/10/13/hdose-faculty-leverage-ai-to-improve-literacy/",
+          "title": "HDOSE Faculty Leverage AI to Improve Literacy - School of Human Development and Organizational Studies in Education (HDOSE)",
+          "url": "https://education.ufl.edu/hdose/2026/10/13/hdose-faculty-leverage-ai-to-improve-literacy/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/hdose/events/"
         }
       ]
     },
@@ -13167,6 +14532,11 @@
           "path": "/brand/",
           "title": "Brand",
           "url": "https://education.ufl.edu/helpdesk/brand/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/helpdesk/events/"
         }
       ]
     },
@@ -13265,6 +14635,16 @@
           "path": "/prospective-students/online-med/faq/",
           "title": "Faq",
           "url": "https://education.ufl.edu/higher-education/prospective-students/online-med/faq/"
+        },
+        {
+          "path": "/prospective-students/online-med/program-of-study/",
+          "title": "Program of Study - Higher Education - College of Education",
+          "url": "https://education.ufl.edu/higher-education/prospective-students/online-med/program-of-study/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/higher-education/events/"
         }
       ]
     },
@@ -13278,6 +14658,11 @@
           "path": "/",
           "title": "Home",
           "url": "https://education.ufl.edu/impact/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/impact/events/"
         }
       ]
     },
@@ -13502,6 +14887,26 @@
           "path": "/prospective-students/masters/",
           "title": "Masters",
           "url": "https://education.ufl.edu/math-education/prospective-students/masters/"
+        },
+        {
+          "path": "/prospective-students/online-mae/",
+          "title": "Online M.A.E. - UF Mathematics Education",
+          "url": "https://education.ufl.edu/math-education/prospective-students/online-mae/"
+        },
+        {
+          "path": "/math-education-graduate-minor/",
+          "title": "Math Education Graduate Minor - UF Mathematics Education",
+          "url": "https://education.ufl.edu/math-education/math-education-graduate-minor/"
+        },
+        {
+          "path": "/prospective-students/on-campus-m-a-e/",
+          "title": "On-Campus M.A.E - UF Mathematics Education",
+          "url": "https://education.ufl.edu/math-education/prospective-students/on-campus-m-a-e/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/math-education/events/"
         }
       ]
     },
@@ -14488,6 +15893,51 @@
           "path": "/tag/us-news-rankings/",
           "title": "Us News Rankings",
           "url": "https://education.ufl.edu/news/tag/us-news-rankings/"
+        },
+        {
+          "path": "/2026/10/05/university-of-florida-launches-ai-powered-patsy-nelms-literacy-initiative-to-transform-early-reading-outcomes-for-florida-students/",
+          "title": "University of Florida launches AI-powered Patsy Nelms Literacy Initiative to transform early reading outcomes for Florida students - News",
+          "url": "https://education.ufl.edu/news/2026/10/05/university-of-florida-launches-ai-powered-patsy-nelms-literacy-initiative-to-transform-early-reading-outcomes-for-florida-students/"
+        },
+        {
+          "path": "/2026/05/28/uf-research-scientist-leads-team-in-machine-learning-study-for-mothers-perinatal-depression-risk/",
+          "title": "UF research scientist leads team in machine learning study for mothers' perinatal depression risk - News",
+          "url": "https://education.ufl.edu/news/2026/05/28/uf-research-scientist-leads-team-in-machine-learning-study-for-mothers-perinatal-depression-risk/"
+        },
+        {
+          "path": "/2026/06/24/uf-assistant-professor-receives-2026-provosts-excellence-award/",
+          "title": "UF Assistant Professor Receives 2026 Provost's Excellence Award - News",
+          "url": "https://education.ufl.edu/news/2026/06/24/uf-assistant-professor-receives-2026-provosts-excellence-award/"
+        },
+        {
+          "path": "/2026/08/04/uf-led-florida-ai-k-12-education-task-force-receives-2026-torchbearer-award-for-collaborative-innovation/",
+          "title": "UF-led Florida AI K-12 Education Task Force receives 2026 Torchbearer Award for collaborative innovation - News",
+          "url": "https://education.ufl.edu/news/2026/08/04/uf-led-florida-ai-k-12-education-task-force-receives-2026-torchbearer-award-for-collaborative-innovation/"
+        },
+        {
+          "path": "/2026/08/10/building-student-success-uf-college-of-education-staff-receive-2026-superior-accomplishment-awards/",
+          "title": "Building student success: UF College of Education staff receive 2026 Superior Accomplishment Awards - News",
+          "url": "https://education.ufl.edu/news/2026/08/10/building-student-success-uf-college-of-education-staff-receive-2026-superior-accomplishment-awards/"
+        },
+        {
+          "path": "/2026/10/15/university-of-florida-institute-of-higher-education-partner-with-south-florida-state-college-for-innovative-workforce-grant/",
+          "title": "University of Florida Institute of Higher Education Partner with South Florida State College for Innovative Workforce Grant - News",
+          "url": "https://education.ufl.edu/news/2026/10/15/university-of-florida-institute-of-higher-education-partner-with-south-florida-state-college-for-innovative-workforce-grant/"
+        },
+        {
+          "path": "/2026/10/19/teaching-through-research-uf-examines-the-parenting-experience-of-military-mothers/",
+          "title": "Teaching Through Research: UF Examines the Parenting Experience of Military Mothers - News",
+          "url": "https://education.ufl.edu/news/2026/10/19/teaching-through-research-uf-examines-the-parenting-experience-of-military-mothers/"
+        },
+        {
+          "path": "/2026/11/20/global-perspectives-expand-ufs-impact-on-education/",
+          "title": "Global perspectives expand UF's impact on education - News",
+          "url": "https://education.ufl.edu/news/2026/11/20/global-perspectives-expand-ufs-impact-on-education/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/news/events/"
         }
       ]
     },
@@ -14544,6 +15994,26 @@
           "path": "/resources/",
           "title": "Resources",
           "url": "https://education.ufl.edu/prevention-intervention-network/resources/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events from November 20 – September 18 – Prevention & Intervention Network",
+          "url": "https://education.ufl.edu/prevention-intervention-network/events/"
+        },
+        {
+          "path": "/event/pin-speaker-series-presents-wendy-reinke-phd/",
+          "title": "PIN Speaker Series presents Wendy Reinke, PhD - Prevention & Intervention Network",
+          "url": "https://education.ufl.edu/prevention-intervention-network/event/pin-speaker-series-presents-wendy-reinke-phd/"
+        },
+        {
+          "path": "/event/pin-speaker-series-presents-elizabeth-bettini-phd/",
+          "title": "PIN Speaker Series presents Elizabeth Bettini, PhD - Prevention & Intervention Network",
+          "url": "https://education.ufl.edu/prevention-intervention-network/event/pin-speaker-series-presents-elizabeth-bettini-phd/"
+        },
+        {
+          "path": "/event/pin-speaker-series-presents-susan-white-phd/",
+          "title": "PIN Speaker Series presents Susan White, PhD - Prevention & Intervention Network",
+          "url": "https://education.ufl.edu/prevention-intervention-network/event/pin-speaker-series-presents-susan-white-phd/"
         }
       ]
     },
@@ -14557,6 +16027,11 @@
           "path": "/",
           "title": "Home",
           "url": "https://education.ufl.edu/program-directory/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/program-directory/events/"
         }
       ]
     },
@@ -14663,6 +16138,31 @@
           "path": "/prospective-students/specialist/faq/",
           "title": "Faq",
           "url": "https://education.ufl.edu/reading-education/prospective-students/specialist/faq/"
+        },
+        {
+          "path": "/prospective-students/online-mae/",
+          "title": "Online-MAE - Reading and Literacy Education",
+          "url": "https://education.ufl.edu/reading-education/prospective-students/online-mae/"
+        },
+        {
+          "path": "/prospective-students/on-campus-mae/",
+          "title": "On-campus MAE - Reading and Literacy Education",
+          "url": "https://education.ufl.edu/reading-education/prospective-students/on-campus-mae/"
+        },
+        {
+          "path": "/prospective-students/online-m-ed/",
+          "title": "Online M.Ed. - Reading and Literacy Education",
+          "url": "https://education.ufl.edu/reading-education/prospective-students/online-m-ed/"
+        },
+        {
+          "path": "/prospective-students/on-campus-m-ed/",
+          "title": "On-campus M.Ed. - Reading and Literacy Education",
+          "url": "https://education.ufl.edu/reading-education/prospective-students/on-campus-m-ed/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/reading-education/events/"
         }
       ]
     },
@@ -14926,6 +16426,11 @@
           "path": "/resources/",
           "title": "Resources",
           "url": "https://education.ufl.edu/research-evaluation-methods/resources/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/research-evaluation-methods/events/"
         }
       ]
     },
@@ -15027,6 +16532,11 @@
           "path": "/prospective-students/on-campus-phd/sequence-of-study/",
           "title": "Sequence Of Study",
           "url": "https://education.ufl.edu/school-psychology/prospective-students/on-campus-phd/sequence-of-study/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/school-psychology/events/"
         }
       ]
     },
@@ -15235,6 +16745,11 @@
           "path": "/teacher-leadership-certificate/",
           "title": "Teacher Leadership Certificate",
           "url": "https://education.ufl.edu/school-teaching-learning/teacher-leadership-certificate/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/school-teaching-learning/events/"
         }
       ]
     },
@@ -15358,6 +16873,16 @@
           "path": "/tag/technology/",
           "title": "Technology",
           "url": "https://education.ufl.edu/science-education/tag/technology/"
+        },
+        {
+          "path": "/uf-gulf-scholars-education/",
+          "title": "Gulf Scholars Program - UF Science Education",
+          "url": "https://education.ufl.edu/science-education/uf-gulf-scholars-education/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/science-education/events/"
         }
       ]
     },
@@ -15441,6 +16966,31 @@
           "path": "/the-team/",
           "title": "The Team",
           "url": "https://education.ufl.edu/sespecs/the-team/"
+        },
+        {
+          "path": "/2026/06/11/faculty-in-the-pin-center-awarded-ai-grant/",
+          "title": "Faculty in the PIN Center Awarded AI Grant - School of Special Education, School Psychology, and Early Childhood Studies",
+          "url": "https://education.ufl.edu/sespecs/2026/06/11/faculty-in-the-pin-center-awarded-ai-grant/"
+        },
+        {
+          "path": "/2026/08/12/pin-center-faculty-member-receives-journal-award/",
+          "title": "PIN Center Faculty Member Receives Journal Award - School of Special Education, School Psychology, and Early Childhood Studies",
+          "url": "https://education.ufl.edu/sespecs/2026/08/12/pin-center-faculty-member-receives-journal-award/"
+        },
+        {
+          "path": "/2026/09/23/phd-student-in-special-education-wins-national-scholarship/",
+          "title": "PhD student in Special Education Wins National Scholarship - School of Special Education, School Psychology, and Early Childhood Studies",
+          "url": "https://education.ufl.edu/sespecs/2026/09/23/phd-student-in-special-education-wins-national-scholarship/"
+        },
+        {
+          "path": "/2026/06/11/sespecs-school-psychology-graduate-students-win-national-competition/",
+          "title": "SESPECS School Psychology Graduate Students Win National Competition - School of Special Education, School Psychology, and Early Childhood Studies",
+          "url": "https://education.ufl.edu/sespecs/2026/06/11/sespecs-school-psychology-graduate-students-win-national-competition/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/sespecs/events/"
         }
       ]
     },
@@ -15570,6 +17120,11 @@
           "path": "/faq/",
           "title": "Faq",
           "url": "https://education.ufl.edu/social-studies-education/faq/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/social-studies-education/events/"
         }
       ]
     },
@@ -15698,6 +17253,16 @@
           "path": "/prospective-students/online-med/faq/",
           "title": "Faq",
           "url": "https://education.ufl.edu/special-education/prospective-students/online-med/faq/"
+        },
+        {
+          "path": "/prospective-students/dyslexia-graduate-certificate/program-courses/",
+          "title": "Dyslexia Specialist Certificate Courses - UF Special Education",
+          "url": "https://education.ufl.edu/special-education/prospective-students/dyslexia-graduate-certificate/program-courses/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/special-education/events/"
         }
       ]
     },
@@ -15796,6 +17361,116 @@
           "path": "/undergraduate-research/",
           "title": "Undergraduate Research",
           "url": "https://education.ufl.edu/student-services/undergraduate-research/"
+        },
+        {
+          "path": "/2026/05/20/edugator-newsletter-may-20-2026/",
+          "title": "EduGator Newsletter |May 20, 2026 - Student Services",
+          "url": "https://education.ufl.edu/student-services/2026/05/20/edugator-newsletter-may-20-2026/"
+        },
+        {
+          "path": "/clinical-experiences/",
+          "title": "Clinical Experiences - Student Services",
+          "url": "https://education.ufl.edu/student-services/clinical-experiences/"
+        },
+        {
+          "path": "/2026/11/04/edugator-newsletter-november-4-2026/",
+          "title": "EduGator Newsletter |November 4, 2026 - Student Services",
+          "url": "https://education.ufl.edu/student-services/2026/11/04/edugator-newsletter-november-4-2026/"
+        },
+        {
+          "path": "/2026/11/18/edugator-newsletter-november-18-2026/",
+          "title": "EduGator Newsletter |November 18, 2026 - Student Services",
+          "url": "https://education.ufl.edu/student-services/2026/11/18/edugator-newsletter-november-18-2026/"
+        },
+        {
+          "path": "/2026/12/02/edugator-newsletter-december-2-2026/",
+          "title": "EduGator Newsletter | December 2, 2026 - Student Services",
+          "url": "https://education.ufl.edu/student-services/2026/12/02/edugator-newsletter-december-2-2026/"
+        },
+        {
+          "path": "/2026/07/29/edugator-newsletter-july-29-2026/",
+          "title": "EduGator Newsletter |July 29, 2026 - Student Services",
+          "url": "https://education.ufl.edu/student-services/2026/07/29/edugator-newsletter-july-29-2026/"
+        },
+        {
+          "path": "/2026/08/19/edugator-newsletter-august-19-2026/",
+          "title": "EduGator Newsletter |August 19, 2026 - Student Services",
+          "url": "https://education.ufl.edu/student-services/2026/08/19/edugator-newsletter-august-19-2026/"
+        },
+        {
+          "path": "/2026/09/02/edugator-newsletter-september-2-2026/",
+          "title": "EduGator Newsletter |September 2, 2026 - Student Services",
+          "url": "https://education.ufl.edu/student-services/2026/09/02/edugator-newsletter-september-2-2026/"
+        },
+        {
+          "path": "/2026/09/09/edugator-newsletter-september-9-2026/",
+          "title": "EduGator Newsletter |September 9, 2026 - Student Services",
+          "url": "https://education.ufl.edu/student-services/2026/09/09/edugator-newsletter-september-9-2026/"
+        },
+        {
+          "path": "/2026/09/23/edugator-newsletter-september-23-2026/",
+          "title": "EduGator Newsletter |September 23, 2026 - Student Services",
+          "url": "https://education.ufl.edu/student-services/2026/09/23/edugator-newsletter-september-23-2026/"
+        },
+        {
+          "path": "/2026/10/07/edugator-newsletter-october-7-2026/",
+          "title": "EduGator Newsletter |October 7, 2026 - Student Services",
+          "url": "https://education.ufl.edu/student-services/2026/10/07/edugator-newsletter-october-7-2026/"
+        },
+        {
+          "path": "/2026/10/21/edugator-newsletter-october-21-2026/",
+          "title": "EduGator Newsletter |October 21, 2026 - Student Services",
+          "url": "https://education.ufl.edu/student-services/2026/10/21/edugator-newsletter-october-21-2026/"
+        },
+        {
+          "path": "/clinical-experiences/interns-practicum-students/",
+          "title": "Interns/Practicum Students - Student Services",
+          "url": "https://education.ufl.edu/student-services/clinical-experiences/interns-practicum-students/"
+        },
+        {
+          "path": "/clinical-experiences/mentors-and-site-supervisors/",
+          "title": "Mentors and Site Supervisors - Student Services",
+          "url": "https://education.ufl.edu/student-services/clinical-experiences/mentors-and-site-supervisors/"
+        },
+        {
+          "path": "/clinical-experiences/university-supervisors/",
+          "title": "University Supervisors - Student Services",
+          "url": "https://education.ufl.edu/student-services/clinical-experiences/university-supervisors/"
+        },
+        {
+          "path": "/clinical-experiences/clinical-edugator-of-the-year/",
+          "title": "Clinical “EduGator” of the Year - Student Services",
+          "url": "https://education.ufl.edu/student-services/clinical-experiences/clinical-edugator-of-the-year/"
+        },
+        {
+          "path": "/clinical-experiences/contact-us/",
+          "title": "Contact Us - Student Services",
+          "url": "https://education.ufl.edu/student-services/clinical-experiences/contact-us/"
+        },
+        {
+          "path": "/university-scholars-program-application/",
+          "title": "University Scholars Program Application 2027-2028 - Student Services",
+          "url": "https://education.ufl.edu/student-services/university-scholars-program-application/"
+        },
+        {
+          "path": "/2026/06/17/edugator-newsletter-june-17-2026/",
+          "title": "EduGator Newsletter |June 17, 2026 - Student Services",
+          "url": "https://education.ufl.edu/student-services/2026/06/17/edugator-newsletter-june-17-2026/"
+        },
+        {
+          "path": "/2026/07/08/edugator-newsletter-july-8-2026/",
+          "title": "EduGator Newsletter |July 8, 2026 - Student Services",
+          "url": "https://education.ufl.edu/student-services/2026/07/08/edugator-newsletter-july-8-2026/"
+        },
+        {
+          "path": "/clinical-experiences/final-intern-practicum-evaluations-mentors/",
+          "title": "Final Intern/Practicum Evaluations- Mentors - Student Services",
+          "url": "https://education.ufl.edu/student-services/clinical-experiences/final-intern-practicum-evaluations-mentors/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/student-services/events/"
         }
       ]
     },
@@ -15928,6 +17603,96 @@
           "path": "/header-templates/",
           "title": "Header Templates",
           "url": "https://education.ufl.edu/templates/header-templates/"
+        },
+        {
+          "path": "/content-types/",
+          "title": "Content Types",
+          "url": "https://education.ufl.edu/templates/content-types/"
+        },
+        {
+          "path": "/content-types/cards/",
+          "title": "Cards",
+          "url": "https://education.ufl.edu/templates/content-types/cards/"
+        },
+        {
+          "path": "/content-types/forms/",
+          "title": "Forms",
+          "url": "https://education.ufl.edu/templates/content-types/forms/"
+        },
+        {
+          "path": "/content-types/heroes-and-headers/",
+          "title": "Heroes And Headers",
+          "url": "https://education.ufl.edu/templates/content-types/heroes-and-headers/"
+        },
+        {
+          "path": "/content-types/menus/",
+          "title": "Menus",
+          "url": "https://education.ufl.edu/templates/content-types/menus/"
+        },
+        {
+          "path": "/content-types/news-and-blogs/",
+          "title": "News And Blogs",
+          "url": "https://education.ufl.edu/templates/content-types/news-and-blogs/"
+        },
+        {
+          "path": "/global-styles/",
+          "title": "Global Styles",
+          "url": "https://education.ufl.edu/templates/global-styles/"
+        },
+        {
+          "path": "/global-styles/accordion/",
+          "title": "Accordion",
+          "url": "https://education.ufl.edu/templates/global-styles/accordion/"
+        },
+        {
+          "path": "/global-styles/breadcrumbs/",
+          "title": "Breadcrumbs",
+          "url": "https://education.ufl.edu/templates/global-styles/breadcrumbs/"
+        },
+        {
+          "path": "/global-styles/buttons/",
+          "title": "Buttons",
+          "url": "https://education.ufl.edu/templates/global-styles/buttons/"
+        },
+        {
+          "path": "/global-styles/color/",
+          "title": "Color",
+          "url": "https://education.ufl.edu/templates/global-styles/color/"
+        },
+        {
+          "path": "/global-styles/section-layouts/",
+          "title": "Section Layouts",
+          "url": "https://education.ufl.edu/templates/global-styles/section-layouts/"
+        },
+        {
+          "path": "/global-styles/type/",
+          "title": "Type",
+          "url": "https://education.ufl.edu/templates/global-styles/type/"
+        },
+        {
+          "path": "/page-templates/",
+          "title": "Page Templates",
+          "url": "https://education.ufl.edu/templates/page-templates/"
+        },
+        {
+          "path": "/page-templates/blog/",
+          "title": "Blog",
+          "url": "https://education.ufl.edu/templates/page-templates/blog/"
+        },
+        {
+          "path": "/page-templates/faq/",
+          "title": "Faq",
+          "url": "https://education.ufl.edu/templates/page-templates/faq/"
+        },
+        {
+          "path": "/page-templates/program-landing-page/",
+          "title": "Program Landing Page",
+          "url": "https://education.ufl.edu/templates/page-templates/program-landing-page/"
+        },
+        {
+          "path": "/page-templates/specialty-landing-page/",
+          "title": "Specialty Landing Page",
+          "url": "https://education.ufl.edu/templates/page-templates/specialty-landing-page/"
         }
       ]
     },
@@ -15991,6 +17756,21 @@
           "path": "/testimonials/",
           "title": "Testimonials",
           "url": "https://education.ufl.edu/tlsi/testimonials/"
+        },
+        {
+          "path": "/prospective-students/teacher-leadership-certificate/",
+          "title": "Teacher Leadership Certificate - Teacher Leadership for School Improvement",
+          "url": "https://education.ufl.edu/tlsi/prospective-students/teacher-leadership-certificate/"
+        },
+        {
+          "path": "/prospective-students/teacher-leadership-certificate/application-instructions-certificate-program/",
+          "title": "Application Instructions - Certificate Program - Teacher Leadership for School Improvement",
+          "url": "https://education.ufl.edu/tlsi/prospective-students/teacher-leadership-certificate/application-instructions-certificate-program/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/tlsi/events/"
         }
       ]
     },
@@ -16029,6 +17809,11 @@
           "path": "/prospective-students/faq/",
           "title": "Faq",
           "url": "https://education.ufl.edu/uf-teach/prospective-students/faq/"
+        },
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/uf-teach/events/"
         }
       ]
     },
@@ -16077,6 +17862,19 @@
           "path": "/experience/water-shapes-florida/",
           "title": "Water Shapes Florida",
           "url": "https://education.ufl.edu/verse/experience/water-shapes-florida/"
+        }
+      ]
+    },
+    {
+      "id": "education-ufl-edu-secondary-teacher-prep",
+      "baseUrl": "https://education.ufl.edu/secondary-teacher-prep/",
+      "title": "Secondary Teacher Preparation - Secondary Teacher Preparation",
+      "isLive": true,
+      "pages": [
+        {
+          "path": "/events/",
+          "title": "Events",
+          "url": "https://education.ufl.edu/secondary-teacher-prep/events/"
         }
       ]
     }
