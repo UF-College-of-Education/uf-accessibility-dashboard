@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Google Apps Script source (runs in Apps Script, not Node or the browser)
+    "apps-script/**",
   ]),
 ]);
 

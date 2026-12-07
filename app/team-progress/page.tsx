@@ -4,7 +4,6 @@ import { useState, useEffect } from 'react';
 import { Shield, ArrowLeft } from 'lucide-react';
 import { fetchSites, Site } from '../components/DataService';
 import TeamProgress from '@/components/dashboard/team-progress';
-import BallCursor from '@/components/ball-cursor';
 import InteractiveBackground from '@/components/interactive-background';
 import {
   PageStatusType,
@@ -34,8 +33,10 @@ export default function TeamProgressPage() {
       try {
         // Load cloud data first (same as StatusCheckPage)
         const sheetData = await fetchAllDataFromSheet();
+        // Use the merged map directly so a localStorage quota failure can't show stale statuses
+        let sheetStatuses: Record<string, LocalStatus> | null = null;
         if (sheetData.success && Object.keys(sheetData.statuses).length > 0) {
-          mergeSheetDataIntoLocal(sheetData.statuses);
+          sheetStatuses = mergeSheetDataIntoLocal(sheetData.statuses);
         }
 
         // Load sites
@@ -48,9 +49,16 @@ export default function TeamProgressPage() {
         }));
         setSites(siteData);
 
-        // Load statuses and team members from localStorage
-        const statuses = getAllPageStatusesLocal();
-        const members = getTeamMembersLocal();
+        // Load statuses and team members (the sheet's if we have them, else this browser's copy)
+        const statuses = sheetStatuses ?? getAllPageStatusesLocal();
+        const sheetNames = new Map<string, string>();
+        for (const raw of sheetData.success ? sheetData.teamMembers : []) {
+          const name = (raw || '').trim();
+          if (name && !sheetNames.has(name.toLowerCase())) sheetNames.set(name.toLowerCase(), name);
+        }
+        const members: TeamMember[] = sheetNames.size > 0
+          ? Array.from(sheetNames.values()).map(name => ({ name, email: '', role: 'Team Member' }))
+          : getTeamMembersLocal();
 
         setPageStatuses(statuses);
         setTeamMembers(members);
@@ -82,9 +90,8 @@ export default function TeamProgressPage() {
 
   return (
     <>
-      <BallCursor />
       <InteractiveBackground />
-      <div className="relative z-10 min-h-screen bg-transparent" style={{ cursor: 'none' }}>
+      <div className="relative z-10 min-h-screen bg-transparent">
         {/* Header */}
         <header className="relative overflow-hidden border-b border-white/[0.06]">
           <div className="absolute inset-0 bg-gradient-to-br from-emerald-600/10 via-transparent to-teal-600/5" />
@@ -96,8 +103,9 @@ export default function TeamProgressPage() {
                 href="/status"
                 className="flex items-center justify-center w-10 h-10 rounded-xl bg-white/[0.06] border border-white/[0.08] hover:bg-white/[0.1] transition-colors"
                 title="Back to Status Dashboard"
+                aria-label="Back to Status Dashboard"
               >
-                <ArrowLeft className="w-5 h-5 text-muted-foreground" />
+                <ArrowLeft className="w-5 h-5 text-muted-foreground" aria-hidden="true" />
               </a>
               <div className="flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-500 shadow-lg shadow-emerald-500/25 animate-float">
                 <Shield className="w-6 h-6 text-white" />
