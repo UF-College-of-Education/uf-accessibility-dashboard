@@ -6,7 +6,6 @@ import StatusCheckPage from './components/StatusCheckPage';
 import { Site, triggerGitHubAction, fetchSites } from './components/DataService';
 import { AuditPageResult, auditManager, AuditRun } from './components/AuditService';
 import { CheckCircle, AlertCircle, History, ExternalLink, Shield, Activity } from 'lucide-react';
-import BallCursor from '@/components/ball-cursor';
 import InteractiveBackground from '@/components/interactive-background';
 
 export default function Home() {
@@ -322,9 +321,8 @@ export default function Home() {
 
   return (
     <>
-      <BallCursor />
       <InteractiveBackground />
-      <main className="relative z-10 min-h-screen bg-transparent" style={{ cursor: 'none' }}>
+      <main className="relative z-10 min-h-screen bg-transparent">
         {/* Header */}
         <header className="relative overflow-hidden border-b border-white/[0.06]">
           <div className="absolute inset-0 bg-gradient-to-br from-blue-600/10 via-transparent to-cyan-600/5" />

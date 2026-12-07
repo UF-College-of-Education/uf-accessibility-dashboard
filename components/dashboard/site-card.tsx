@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, memo } from "react";
+import { useState, useEffect, useMemo, memo } from "react";
 import {
   ChevronDown,
   CheckCircle2,
@@ -21,6 +21,13 @@ import {
 } from "@/components/ui/tooltip";
 import { STATUS_OPTIONS, type SiteData, type TeamMember, type PageStatusType, type ScanResultData } from '@/app/components/GoogleSheetsService';
 import type { SiteimproveData } from '@/app/components/SiteimproveService';
+import {
+  LighthousePageBadges,
+  getLighthousePage,
+  needsRecheck,
+  RECHECK_THRESHOLD,
+  type LighthousePageData,
+} from '@/components/dashboard/lighthouse-issues';
 interface LocalStatus { status: PageStatusType; assignedTo: string; notes: string; updatedDate: string; }
 
 interface SiteCardProps {
@@ -36,7 +43,7 @@ interface SiteCardProps {
   getScanData: (pageUrl: string) => ScanResultData | null;
   siteimproveData?: SiteimproveData | null;
   lighthouseScore?: number | null;
-  lighthousePages?: Record<string, { score: number | null; status?: number }>;
+  lighthousePages?: Record<string, LighthousePageData>;
   siteTheme?: string | null;
 }
 
@@ -164,6 +171,16 @@ function SiteCard({
     notFound: fourOhFourInSite,
   };
 
+  // Pages marked completed whose Lighthouse score is still below the threshold
+  const recheckCount = useMemo(
+    () =>
+      site.pages.reduce(
+        (n, p) => (needsRecheck(pageStatuses[p.url]?.status, getLighthousePage(lighthousePages, p.url)) ? n + 1 : n),
+        0
+      ),
+    [site.pages, pageStatuses, lighthousePages]
+  );
+
   return (
     <TooltipProvider>
       <div
@@ -213,6 +230,15 @@ function SiteCard({
                     : "text-red-400 bg-red-500/10 border-red-500/20"
                 }`}>
                   A11y: {lighthouseScore}
+                </span>
+              )}
+              {recheckCount > 0 && (
+                <span className="inline-flex items-center gap-1 text-[10px] py-0.5 px-2 rounded-full font-semibold border whitespace-nowrap text-orange-200 bg-orange-500/20 border-orange-400/50">
+                  <AlertTriangle className="w-2.5 h-2.5" aria-hidden="true" />
+                  {recheckCount} to re-check
+                  <span className="sr-only">
+                    {" "}(marked completed, but Lighthouse score below {RECHECK_THRESHOLD})
+                  </span>
                 </span>
               )}
             </div>
@@ -330,9 +356,7 @@ function SiteCard({
                     || null;
 
                   // Lighthouse per-page score
-                  const lhData = lighthousePages?.[page.url] ?? lighthousePages?.[page.url.replace(/\/$/, '')] ?? null;
-                  const lhScore = lhData?.score ?? null;
-                  const lhStatus = lhData?.status;
+                  const lhData = getLighthousePage(lighthousePages, page.url);
 
                   return (
                     <div
@@ -378,21 +402,7 @@ function SiteCard({
                               </span>
                             </>
                           )}
-                          {lhStatus === 404 || lhScore === 0 ? (
-                            <span className="inline-flex items-center gap-0.5 text-[10px] font-mono px-1.5 py-0.5 rounded-full border text-gray-400 bg-gray-500/10 border-gray-500/20">
-                              404
-                            </span>
-                          ) : lhScore != null ? (
-                            <span className={`inline-flex items-center gap-0.5 text-[10px] font-mono px-1.5 py-0.5 rounded-full border ${
-                              lhScore >= 90
-                                ? "text-emerald-400 bg-emerald-500/10 border-emerald-500/20"
-                                : lhScore >= 50
-                                ? "text-amber-400 bg-amber-500/10 border-amber-500/20"
-                                : "text-red-400 bg-red-500/10 border-red-500/20"
-                            }`}>
-                              LH: {lhScore}
-                            </span>
-                          ) : null}
+                          <LighthousePageBadges data={lhData} pageStatus={status.status} />
                           {siteTheme === 'enfold' && (
                             <span className="inline-flex items-center gap-0.5 text-[10px] font-mono px-1.5 py-0.5 rounded-full border text-red-400 bg-red-500/10 border-red-500/20">
                               Enfold

@@ -10,10 +10,16 @@
  *
  * CACHING: Data is cached for 1 hour. Auto-sync only fetches fresh data
  * if the cache is stale. Users can force re-sync via the button.
+ *
+ * SNAPSHOT: public/siteimprove-snapshot.json (written by
+ * scripts/siteimprove-snapshot.mjs) has the same SiteimproveData shape plus
+ * `generatedAt`. It is a static file, so every visitor gets Siteimprove figures
+ * without an API key or live API call. A live sync newer than the snapshot wins.
  */
 
 const STORAGE_KEY = 'uf-accessibility-siteimprove-data';
 const CACHE_DURATION_MS = 60 * 60 * 1000; // 1 hour
+const SNAPSHOT_URL = '/siteimprove-snapshot.json';
 
 // ============================================
 // TYPES
@@ -37,6 +43,86 @@ export interface SiteimproveData {
   pages: Record<string, SiteimprovePageIssue>; // keyed by normalized URL
   lastFetched: string;
   totalPagesWithIssues: number;
+}
+
+/** Static snapshot from scripts/siteimprove-snapshot.mjs (live syncs never have generatedAt). */
+export interface SiteimproveSnapshot extends SiteimproveData {
+  generatedAt: string;
+}
+
+export function isSiteimproveSnapshot(data: SiteimproveData | null | undefined): data is SiteimproveSnapshot {
+  return !!data && typeof (data as Partial<SiteimproveSnapshot>).generatedAt === 'string';
+}
+
+function fetchedAtMs(data: SiteimproveData | null | undefined): number {
+  const t = data ? Date.parse(data.lastFetched) : NaN;
+  return Number.isNaN(t) ? -Infinity : t;
+}
+
+/** The more recently fetched of two data sets (the first one on a tie). */
+export function pickFresherSiteimproveData(
+  a: SiteimproveData | null | undefined,
+  b: SiteimproveData | null | undefined
+): SiteimproveData | null {
+  if (!a) return b ?? null;
+  if (!b) return a;
+  return fetchedAtMs(b) > fetchedAtMs(a) ? b : a;
+}
+
+/** "Dec 7, 2026, 3:04 PM EST" (Eastern time, like the data-freshness row). */
+export function formatSiteimproveDate(iso: string): string {
+  const t = Date.parse(iso);
+  if (Number.isNaN(t)) return 'an unknown date';
+  return new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/New_York',
+    month: 'short',
+    day: 'numeric',
+    year: 'numeric',
+    hour: 'numeric',
+    minute: '2-digit',
+    timeZoneName: 'short',
+  }).format(new Date(t));
+}
+
+/** One-line description of which Siteimprove data is shown, for the sync button's tooltip. */
+export function describeSiteimproveData(data: SiteimproveData | null | undefined): string {
+  if (!data) return 'No Siteimprove data loaded. Click to fetch live data from Siteimprove.';
+  const count = `${data.totalPagesWithIssues} page${data.totalPagesWithIssues === 1 ? '' : 's'} with issues`;
+  return isSiteimproveSnapshot(data)
+    ? `Showing the Siteimprove snapshot from ${formatSiteimproveDate(data.generatedAt)} (${count}). Click to fetch live data.`
+    : `Showing live Siteimprove data synced ${formatSiteimproveDate(data.lastFetched)} (${count}). Click to re-sync.`;
+}
+
+let snapshotRequest: Promise<SiteimproveSnapshot | null> | null = null;
+
+/**
+ * Load the static snapshot (once per page load). Resolves to null if the file is
+ * missing or malformed, so callers can fall back to a live sync.
+ */
+export function loadSiteimproveSnapshot(): Promise<SiteimproveSnapshot | null> {
+  if (!snapshotRequest) {
+    snapshotRequest = fetch(SNAPSHOT_URL, { cache: 'no-cache' })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data: unknown): SiteimproveSnapshot | null => {
+        if (typeof data !== 'object' || data === null) return null;
+        const d = data as Partial<SiteimproveSnapshot>;
+        if (typeof d.generatedAt !== 'string' || Number.isNaN(Date.parse(d.generatedAt))) return null;
+        if (typeof d.pages !== 'object' || d.pages === null) return null;
+        return {
+          pages: d.pages,
+          generatedAt: d.generatedAt,
+          lastFetched: typeof d.lastFetched === 'string' ? d.lastFetched : d.generatedAt,
+          totalPagesWithIssues:
+            typeof d.totalPagesWithIssues === 'number' ? d.totalPagesWithIssues : Object.keys(d.pages).length,
+        };
+      })
+      .catch((err: unknown) => {
+        console.warn('Could not load the Siteimprove snapshot:', err);
+        snapshotRequest = null; // let a later caller retry
+        return null;
+      });
+  }
+  return snapshotRequest;
 }
 
 // ============================================

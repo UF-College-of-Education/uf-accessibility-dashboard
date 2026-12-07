@@ -12,7 +12,8 @@ import NotesDialog from '@/components/dashboard/notes-dialog';
 import ReportDialog from '@/components/dashboard/report-dialog';
 import StatusLegend from '@/components/dashboard/status-legend';
 import TeamProgress from '@/components/dashboard/team-progress';
-import BallCursor from '@/components/ball-cursor';
+import DataFreshness from '@/components/dashboard/data-freshness';
+import { loadLighthouseScores, type LighthousePageData } from '@/components/dashboard/lighthouse-issues';
 import InteractiveBackground from '@/components/interactive-background';
 import {
   PageStatusType,
@@ -42,8 +43,14 @@ import {
 import {
   syncAllSiteimproveData,
   getSiteimproveDataLocal,
+  loadSiteimproveSnapshot,
+  pickFresherSiteimproveData,
+  describeSiteimproveData,
   type SiteimproveData,
 } from './SiteimproveService';
+
+// A static Siteimprove snapshot younger than this is shown without a live sync on load.
+const SITEIMPROVE_SNAPSHOT_MAX_AGE_MS = 24 * 60 * 60 * 1000;
 
 interface Props {
   sites: SiteData[];
@@ -71,7 +78,7 @@ export default function StatusCheckPage({ sites }: Props) {
   const [searchQuery, setSearchQuery] = useState('');
   const [visibleSiteCount, setVisibleSiteCount] = useState(15);
   const SITES_PER_BATCH = 15;
-  const [themeFilter, setThemeFilter] = useState<'all' | 'divi' | 'enfold'>('all');
+  const [themeFilter, setThemeFilter] = useState<'all' | 'divi'>('all');
 
   // Siteimprove state
   const [siteimproveStatus, setSiteimproveStatus] = useState<'idle' | 'syncing' | 'done' | 'error'>('idle');
@@ -80,7 +87,7 @@ export default function StatusCheckPage({ sites }: Props) {
 
   // Lighthouse scores (site-level averages + per-page scores)
   const [lighthouseScores, setLighthouseScores] = useState<Record<string, { score: number | null }>>({});
-  const [lighthousePageScores, setLighthousePageScores] = useState<Record<string, { score: number | null; status?: number }>>({});
+  const [lighthousePageScores, setLighthousePageScores] = useState<Record<string, LighthousePageData>>({});
 
   // Theme data (Divi / Enfold)
   const [themeData, setThemeData] = useState<Record<string, string | null>>({});
@@ -107,16 +114,24 @@ export default function StatusCheckPage({ sites }: Props) {
   // ============================================
   useEffect(() => {
     loadDataFromCloud();
-    // Load cached Siteimprove data immediately, then auto-sync fresh data
+    // Siteimprove: show this browser's cached live sync right away, then the static
+    // snapshot if it is newer. Only auto-sync live (every site, through the API) when
+    // the snapshot is missing or more than a day old; the button always syncs live.
     const cached = getSiteimproveDataLocal();
     if (cached) {
       setSiteimproveData(cached);
     }
-    // Auto-sync Siteimprove data (uses cache if less than 1 hour old)
-    handleSiteimproveSync(false);
-    // Load Lighthouse scores
-    fetch('/lighthouse-scores.json?t=' + Date.now())
-      .then(r => r.ok ? r.json() : {})
+    loadSiteimproveSnapshot().then(snapshot => {
+      if (snapshot) {
+        setSiteimproveData(current => pickFresherSiteimproveData(current ?? cached, snapshot));
+      }
+      const snapshotAgeMs = snapshot ? Date.now() - Date.parse(snapshot.generatedAt) : Infinity;
+      if (snapshotAgeMs > SITEIMPROVE_SNAPSHOT_MAX_AGE_MS) {
+        handleSiteimproveSync(false); // uses this browser's cache if less than 1 hour old
+      }
+    });
+    // Load Lighthouse scores (shared with DataFreshness so the 1 MB+ file is downloaded once)
+    loadLighthouseScores()
       .then((data: any) => {
         // Support new format { sites: { [id]: { avgScore } }, pages: { [url]: { score } } }
         if (data.sites) {
@@ -128,11 +143,21 @@ export default function StatusCheckPage({ sites }: Props) {
         } else {
           setLighthouseScores(data);
         }
-        // Extract per-page scores
+        // Extract per-page scores (issues/prevScore/error only exist on entries from newer scans)
         if (data.pages) {
-          const pageScores: Record<string, { score: number | null; status?: number }> = {};
-          for (const [url, info] of Object.entries(data.pages) as [string, any][]) {
-            pageScores[url] = { score: info.score ?? null, status: info.status };
+          const pageScores: Record<string, LighthousePageData> = {};
+          for (const [url, info] of Object.entries(data.pages) as [string, Partial<LighthousePageData>][]) {
+            // Scans from before `issues` was recorded wrote score 0 when Lighthouse couldn't score
+            // the page; treat those as unscored rather than as a real 0 (and a false "Re-check").
+            const legacyUnscored = info.score === 0 && !info.issues;
+            pageScores[url] = {
+              score: legacyUnscored ? null : info.score ?? null,
+              status: info.status,
+              issues: info.issues && typeof info.issues === 'object' ? info.issues : undefined,
+              prevScore: typeof info.prevScore === 'number' ? info.prevScore : undefined,
+              error: info.error === true || legacyUnscored ? true : undefined,
+              lastRun: info.lastRun,
+            };
           }
           setLighthousePageScores(pageScores);
         }
@@ -187,20 +212,24 @@ export default function StatusCheckPage({ sites }: Props) {
 
     try {
       const sheetData = await fetchAllDataFromSheet();
+      // Statuses merged from the sheet. Used directly (not re-read from localStorage) so a
+      // localStorage quota failure can't leave the page showing stale statuses.
+      let sheetStatuses: Record<string, LocalStatus> | null = null;
 
       if (sheetData.success && Object.keys(sheetData.statuses).length > 0) {
         console.log('✅ Cloud data loaded');
-        mergeSheetDataIntoLocal(sheetData.statuses);
+        sheetStatuses = mergeSheetDataIntoLocal(sheetData.statuses);
 
         if (sheetData.sitePriorities) {
           mergeSitePrioritiesIntoLocal(sheetData.sitePriorities);
         }
 
         if (sheetData.teamMembers && sheetData.teamMembers.length > 0) {
-          const existing = getTeamMembersLocal();
-          // Merge case-insensitively so "surya" and "Surya" show up once (first spelling wins)
+          // The sheet's Team list is the source of truth, so a member removed in one
+          // browser disappears everywhere. Dedupe case-insensitively ("surya" and
+          // "Surya" show up once; first spelling wins).
           const byKey = new Map<string, string>();
-          for (const raw of [...existing.map(m => m.name), ...sheetData.teamMembers]) {
+          for (const raw of sheetData.teamMembers) {
             const name = (raw || '').trim();
             if (name && !byKey.has(name.toLowerCase())) byKey.set(name.toLowerCase(), name);
           }
@@ -219,7 +248,7 @@ export default function StatusCheckPage({ sites }: Props) {
         setCloudStatus('offline');
       }
 
-      const statuses = getAllPageStatusesLocal();
+      const statuses = sheetStatuses ?? getAllPageStatusesLocal();
       const members = getTeamMembersLocal();
       const lastSync = getLastSyncTime();
 
@@ -269,17 +298,30 @@ export default function StatusCheckPage({ sites }: Props) {
 
     try {
       const result = await exportAllPagesToSheet(sites);
+      // Only pages with no row in the sheet are sent; existing rows are never written.
+      const added = result.pagesExported ?? 0;
+      const failed = result.pagesFailed ?? 0;
+      const pagesLabel = (n: number) => `${n} missing page${n === 1 ? '' : 's'}`;
       if (result.success) {
         setExportSuccess(true);
         setLastSyncTimeState(new Date().toLocaleString());
         setCloudStatus('connected');
         setTimeout(() => setExportSuccess(false), 3000);
-        alert(`✅ Successfully exported ${result.pagesExported} pages to Google Sheets!`);
+        alert(
+          added > 0
+            ? `✅ Added ${pagesLabel(added)} to the sheet (existing rows were not changed).`
+            : '✅ Nothing was missing: every page with progress in this browser already has a row in the sheet. No rows were changed.'
+        );
+      } else if (added > 0 || failed > 0) {
+        alert(
+          `⚠️ Added ${added} of ${pagesLabel(added + failed)} to the sheet; ${failed} could not be confirmed. ` +
+          'Existing rows were not changed. Try again later to add the rest.'
+        );
       } else {
-        alert(`❌ Export failed: ${result.error}`);
+        alert(`❌ Could not add missing pages: ${result.error}`);
       }
     } catch (error) {
-      alert(`❌ Export failed: ${error}`);
+      alert(`❌ Could not add missing pages: ${error}`);
     } finally {
       setExporting(false);
     }
@@ -300,13 +342,24 @@ export default function StatusCheckPage({ sites }: Props) {
       updatedDate: new Date().toISOString(),
     };
 
+    // Write only what changed, so this browser's (possibly stale) assignee/notes
+    // can't overwrite a teammate's newer edit. Resetting to Not Started clears the assignee.
     savePageStatusLocal(pageUrl, {
       status: updated.status,
       assignedTo: updated.assignedTo,
       notes: updated.notes,
-    });
+    }, { fields: newStatus === 'not-started' ? ['status', 'assignedTo'] : ['status'], ...pageInfo(pageUrl) });
 
     setPageStatuses(prev => ({ ...prev, [pageUrl]: updated }));
+  }
+
+  /** Site name and title, used only if the sheet has no row for the page yet. */
+  function pageInfo(pageUrl: string): { siteName?: string; title?: string } {
+    for (const site of sites) {
+      const page = site.pages.find(p => p.url === pageUrl);
+      if (page) return { siteName: site.title || site.id, title: page.title || pageUrl };
+    }
+    return {};
   }
 
   function updateAssignment(pageUrl: string, assignedTo: string) {
@@ -327,7 +380,7 @@ export default function StatusCheckPage({ sites }: Props) {
       status: updated.status,
       assignedTo: updated.assignedTo,
       notes: updated.notes,
-    });
+    }, { fields: ['assignedTo'], ...pageInfo(pageUrl) });
 
     setPageStatuses(prev => ({ ...prev, [pageUrl]: updated }));
   }
@@ -374,7 +427,7 @@ export default function StatusCheckPage({ sites }: Props) {
       status: updated.status,
       assignedTo: updated.assignedTo,
       notes: updated.notes,
-    });
+    }, { fields: ['notes'], ...pageInfo(pageUrl) });
 
     setPageStatuses(prev => ({ ...prev, [pageUrl]: updated }));
     setNotesDialog({ isOpen: false, pageUrl: '', pageTitle: '', notes: '' });
@@ -431,7 +484,8 @@ export default function StatusCheckPage({ sites }: Props) {
   const totalSitesExcluding404 = sites.filter(site =>
     site.pages.some(p => pageStatuses[p.url]?.status !== '404')
   ).length;
-  const completedPages = Object.values(pageStatuses).filter(s => s.status === 'completed').length;
+  // Only count pages that are in the site list (sheet rows can include URLs no longer listed), same basis as totalPages
+  const completedPages = sites.reduce((sum, s) => sum + s.pages.filter(p => pageStatuses[p.url]?.status === 'completed').length, 0);
   const completedSites = sites.filter(site => {
     const nonFourOhFourPages = site.pages.filter(p => pageStatuses[p.url]?.status !== '404');
     return nonFourOhFourPages.length > 0 && nonFourOhFourPages.every(p => pageStatuses[p.url]?.status === 'completed');
@@ -446,15 +500,7 @@ export default function StatusCheckPage({ sites }: Props) {
   const diviTotalPages = diviSites.reduce((sum, s) => sum + s.pages.filter(p => pageStatuses[p.url]?.status !== '404').length, 0);
   const diviCompletedPages = diviSites.reduce((sum, s) => sum + s.pages.filter(p => pageStatuses[p.url]?.status === 'completed').length, 0);
 
-  // Enfold sites/pages stats
-  const enfoldSites = sites.filter(s => themeData[s.id] === 'enfold');
-  const enfoldTotalSites = enfoldSites.length;
-  const enfoldCompletedSites = enfoldSites.filter(site => {
-    const nonFourOhFourPages = site.pages.filter(p => pageStatuses[p.url]?.status !== '404');
-    return nonFourOhFourPages.length > 0 && nonFourOhFourPages.every(p => pageStatuses[p.url]?.status === 'completed');
-  }).length;
-  const enfoldTotalPages = enfoldSites.reduce((sum, s) => sum + s.pages.filter(p => pageStatuses[p.url]?.status !== '404').length, 0);
-  const enfoldCompletedPages = enfoldSites.reduce((sum, s) => sum + s.pages.filter(p => pageStatuses[p.url]?.status === 'completed').length, 0);
+  // (Enfold stats removed: every former Enfold site has migrated to Divi.)
 
   // Sort + filter sites
   const sortedSites = useMemo(() => {
@@ -496,9 +542,8 @@ export default function StatusCheckPage({ sites }: Props) {
   // ============================================
   return (
     <TooltipProvider>
-      <BallCursor />
       <InteractiveBackground />
-      <div className="relative z-10 min-h-screen bg-transparent" style={{ cursor: 'none' }}>
+      <div className="relative z-10 min-h-screen bg-transparent">
         {/* Top banner */}
         <header className="relative overflow-hidden border-b border-white/[0.06]">
           <div className="absolute inset-0 bg-gradient-to-br from-blue-600/10 via-transparent to-cyan-600/5" />
@@ -533,6 +578,9 @@ export default function StatusCheckPage({ sites }: Props) {
 
         {/* Main content */}
         <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
+          {/* How fresh each data source is */}
+          <DataFreshness />
+
           {/* Stat cards */}
           <StatCards
             completedSites={completedSites}
@@ -543,10 +591,6 @@ export default function StatusCheckPage({ sites }: Props) {
             diviTotalSites={diviTotalSites}
             diviCompletedPages={diviCompletedPages}
             diviTotalPages={diviTotalPages}
-            enfoldCompletedSites={enfoldCompletedSites}
-            enfoldTotalSites={enfoldTotalSites}
-            enfoldCompletedPages={enfoldCompletedPages}
-            enfoldTotalPages={enfoldTotalPages}
           />
 
           {/* Team members */}
@@ -589,6 +633,7 @@ export default function StatusCheckPage({ sites }: Props) {
             onSearchChange={(q: string) => { setSearchQuery(q); setVisibleSiteCount(SITES_PER_BATCH); }}
             siteimproveStatus={siteimproveStatus}
             siteimproveMessage={siteimproveMessage}
+            siteimproveTitle={describeSiteimproveData(siteimproveData)}
             onSiteimproveSync={handleSiteimproveSync}
           />
 
@@ -597,7 +642,7 @@ export default function StatusCheckPage({ sites }: Props) {
             <div className="flex items-center justify-between mb-1 animate-fade-in-up" style={{ animationDelay: '600ms' }}>
               <h2 className="text-sm font-semibold text-foreground flex items-center gap-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />
-                {themeFilter === 'all' ? 'All Sites' : themeFilter === 'divi' ? 'Divi Sites' : 'Enfold Sites'}
+                {themeFilter === 'divi' ? 'Divi Sites' : 'All Sites'}
                 <span className="text-xs font-mono text-muted-foreground bg-white/[0.06] px-2 py-0.5 rounded-full">
                   {sortedSites.length}
                 </span>
@@ -624,17 +669,6 @@ export default function StatusCheckPage({ sites }: Props) {
                   }`}
                 >
                   Divi
-                </button>
-                <button
-                  type="button"
-                  onClick={() => { setThemeFilter('enfold'); setVisibleSiteCount(SITES_PER_BATCH); }}
-                  className={`px-3 py-1 text-xs font-medium rounded-lg border transition-colors ${
-                    themeFilter === 'enfold'
-                      ? 'text-red-400 bg-red-500/15 border-red-500/30'
-                      : 'text-muted-foreground bg-white/[0.04] border-white/[0.08] hover:bg-white/[0.08]'
-                  }`}
-                >
-                  Enfold
                 </button>
               </div>
             </div>

@@ -46,24 +46,55 @@ const AVATAR_GRADIENTS = [
   "from-fuchsia-500 to-pink-400",
 ];
 
+// The team works in Gainesville, so "a day" means a calendar day in Eastern time,
+// whatever time zone the viewer's browser (or UTC) is in.
+const TEAM_TIME_ZONE = "America/New_York";
+
+const ET_DAY_PARTS = new Intl.DateTimeFormat("en-CA", {
+  timeZone: TEAM_TIME_ZONE,
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit",
+});
+
+/** YYYY-MM-DD of the given instant, as a calendar date in Eastern time. */
+function toEasternDateKey(d: Date): string {
+  const parts = ET_DAY_PARTS.formatToParts(d);
+  const get = (type: string) => parts.find((p) => p.type === type)?.value ?? "";
+  return `${get("year")}-${get("month")}-${get("day")}`;
+}
+
+/** Eastern-time date key for `daysAgo` calendar days before today. */
+function easternDateKeyDaysAgo(daysAgo: number): string {
+  const [y, m, d] = toEasternDateKey(new Date()).split("-").map(Number);
+  // Pure calendar arithmetic in UTC (no DST effects), then back to YYYY-MM-DD.
+  return new Date(Date.UTC(y, m - 1, d - daysAgo)).toISOString().slice(0, 10);
+}
+
 function formatDate(isoStr: string): string {
   if (!isoStr) return "—";
-  try {
-    const d = new Date(isoStr);
-    return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
-  } catch {
-    return "—";
-  }
+  const d = new Date(isoStr);
+  if (Number.isNaN(d.getTime())) return "—";
+  return d.toLocaleDateString("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    timeZone: TEAM_TIME_ZONE,
+  });
+}
+
+/** Format a YYYY-MM-DD key as-is (no time-zone shift). */
+function formatDateKey(dateKey: string): string {
+  const d = new Date(`${dateKey}T12:00:00Z`);
+  if (Number.isNaN(d.getTime())) return "—";
+  return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 }
 
 function getDateKey(isoStr: string): string {
   if (!isoStr) return "";
-  try {
-    const d = new Date(isoStr);
-    return d.toISOString().split("T")[0];
-  } catch {
-    return "";
-  }
+  const d = new Date(isoStr);
+  if (Number.isNaN(d.getTime())) return "";
+  return toEasternDateKey(d);
 }
 
 export default function TeamProgress({ pageStatuses, teamMembers, sites, fullPage = false }: TeamProgressProps) {
@@ -161,12 +192,10 @@ export default function TeamProgress({ pageStatuses, teamMembers, sites, fullPag
       dailyMap[dateKey][status.assignedTo]++;
     }
 
-    // Always show exactly last 5 calendar days, even if no activity
+    // Always show exactly last 5 calendar days (Eastern time), even if no activity
     const dates: string[] = [];
     for (let i = 0; i < 5; i++) {
-      const d = new Date();
-      d.setDate(d.getDate() - i);
-      dates.push(d.toISOString().split("T")[0]);
+      dates.push(easternDateKeyDaysAgo(i));
     }
 
     return { dailyMap, dates };
@@ -400,7 +429,7 @@ export default function TeamProgress({ pageStatuses, teamMembers, sites, fullPag
                       {dailyData.dates.map((dateKey) => {
                         const dayData = dailyData.dailyMap[dateKey] || {};
                         const dayTotal = Object.values(dayData).reduce((s, n) => s + n, 0);
-                        const isToday = dateKey === new Date().toISOString().split("T")[0];
+                        const isToday = dateKey === easternDateKeyDaysAgo(0);
 
                         return (
                           <tr
@@ -412,7 +441,7 @@ export default function TeamProgress({ pageStatuses, teamMembers, sites, fullPag
                             <td className="p-3 font-mono text-muted-foreground sticky left-0 bg-[#0a0a0a] z-10">
                               <div className="flex items-center gap-2">
                                 {isToday && <span className="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse" />}
-                                {formatDate(dateKey + "T00:00:00")}
+                                {formatDateKey(dateKey)}
                               </div>
                             </td>
                             {activeUsers.map((user) => {

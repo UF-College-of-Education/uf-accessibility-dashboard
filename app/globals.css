@@ -94,3 +94,22 @@ body {
 @utility text-balance {
   text-wrap: balance;
 }
+
+/*
+ * Honour the OS "reduce motion" setting: stop the infinite shimmer / stripe /
+ * float / spin loops and collapse transitions. Durations are near-zero rather
+ * than `none` so `animate-fade-in-up` (which starts at opacity 0 and uses
+ * fill-mode forwards) still ends fully visible.
+ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}

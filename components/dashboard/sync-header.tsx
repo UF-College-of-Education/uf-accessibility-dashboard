@@ -26,6 +26,8 @@ interface SyncHeaderProps {
   onSearchChange: (query: string) => void;
   siteimproveStatus?: "idle" | "syncing" | "done" | "error";
   siteimproveMessage?: string;
+  /** Tooltip saying which Siteimprove data is shown (snapshot or live sync, and its date). */
+  siteimproveTitle?: string;
   onSiteimproveSync?: () => void;
 }
 
@@ -41,6 +43,7 @@ export default function SyncHeader({
   onSearchChange,
   siteimproveStatus = "idle",
   siteimproveMessage,
+  siteimproveTitle,
   onSiteimproveSync,
 }: SyncHeaderProps) {
   return (
@@ -80,7 +83,7 @@ export default function SyncHeader({
           </span>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <Button
             variant="outline"
             size="sm"
@@ -102,6 +105,7 @@ export default function SyncHeader({
             }`}
             onClick={onExport}
             disabled={exporting}
+            title="Add pages that have progress in this browser but no row in the Google Sheet yet. Rows already in the sheet are never changed."
           >
             {exporting ? (
               <Loader2 className="w-3.5 h-3.5 animate-spin" />
@@ -110,7 +114,7 @@ export default function SyncHeader({
             ) : (
               <Upload className="w-3.5 h-3.5" />
             )}
-            {exporting ? "Exporting..." : exportSuccess ? "Exported!" : "Export"}
+            {exporting ? "Adding missing pages..." : exportSuccess ? "Missing pages added" : "Add missing pages"}
           </Button>
 
           {onSiteimproveSync && (
@@ -126,6 +130,7 @@ export default function SyncHeader({
               }`}
               onClick={onSiteimproveSync}
               disabled={siteimproveStatus === "syncing"}
+              title={siteimproveStatus === "syncing" ? siteimproveMessage : siteimproveTitle}
             >
               {siteimproveStatus === "syncing" ? (
                 <Loader2 className="w-3.5 h-3.5 animate-spin" />
@@ -152,8 +157,9 @@ export default function SyncHeader({
               href="https://docs.google.com/spreadsheets/d/1ntgfO0PeVULOCA-Q1eLfoEJwW-izHlPpP1FvWvVk2UM/edit"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Open Sheet in Google Sheets (opens in a new tab)"
             >
-              <ExternalLink className="w-3.5 h-3.5" />
+              <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
               <span className="hidden sm:inline">Open Sheet</span>
             </a>
           </Button>
