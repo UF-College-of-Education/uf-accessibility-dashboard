@@ -156,6 +156,32 @@ function SiteCard({
   const nonFourOhFourPages = site.pages.filter(
     (p) => pageStatuses[p.url]?.status !== "404"
   );
+
+  // Page order: live pages with the most accessibility issues first (Lighthouse
+  // elements affected + Siteimprove issues), then lower Lighthouse scores, then
+  // the original order; 404 pages always go last.
+  const orderedPages = useMemo(() => {
+    return site.pages
+      .map((page, index) => {
+        const lh = getLighthousePage(lighthousePages, page.url);
+        const lhIssues = lh?.issues ? Object.values(lh.issues).reduce((sum, n) => sum + n, 0) : 0;
+        const si = siteimproveData?.pages?.[page.url] || siteimproveData?.pages?.[page.url.replace(/\/$/, "")];
+        return {
+          page,
+          index,
+          is404: pageStatuses[page.url]?.status === "404",
+          issues: lhIssues + (si?.issues || 0),
+          score: lh && !lh.error && typeof lh.score === "number" ? lh.score : 101,
+        };
+      })
+      .sort((a, b) =>
+        Number(a.is404) - Number(b.is404) ||
+        b.issues - a.issues ||
+        a.score - b.score ||
+        a.index - b.index
+      )
+      .map((entry) => entry.page);
+  }, [site.pages, pageStatuses, lighthousePages, siteimproveData]);
   const completedInSite = nonFourOhFourPages.filter(
     (p) => pageStatuses[p.url]?.status === "completed"
   ).length;
@@ -340,7 +366,7 @@ function SiteCard({
 
             <div className="p-3">
               <div className="space-y-0.5">
-                {site.pages.slice(pageOffset, renderReady ? pageOffset + PAGES_PER_BATCH : pageOffset + INITIAL_RENDER_COUNT).map((page) => {
+                {orderedPages.slice(pageOffset, renderReady ? pageOffset + PAGES_PER_BATCH : pageOffset + INITIAL_RENDER_COUNT).map((page) => {
                   const status = pageStatuses[page.url] || {
                     status: "not-started" as PageStatusType,
                     assignedTo: "",
@@ -512,7 +538,7 @@ function SiteCard({
                     </button>
                   )}
                   <span className="text-[10px] text-muted-foreground font-mono">
-                    Showing {pageOffset + 1}–{Math.min(pageOffset + PAGES_PER_BATCH, site.pages.length)} of {site.pages.length} pages{fourOhFourInSite > 0 ? ` (${fourOhFourInSite} are 404)` : ''}
+                    Showing {pageOffset + 1}–{Math.min(pageOffset + PAGES_PER_BATCH, site.pages.length)} of {site.pages.length} pages{fourOhFourInSite > 0 ? ` (${fourOhFourInSite} are 404, listed last)` : ''} · most issues first
                   </span>
                 </div>
               )}
