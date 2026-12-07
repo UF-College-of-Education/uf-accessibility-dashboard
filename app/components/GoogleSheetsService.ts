@@ -69,6 +69,7 @@ const STATUS_MAP_TO_SHEET: Record<PageStatusType, string> = {
 const STATUS_MAP_FROM_SHEET: Record<string, PageStatusType> = {
   'Not Started': 'not-started',
   'Working on it': 'working',
+  'Working On': 'working', // legacy value still present in some sheet rows
   'Facing Issues': 'issues',
   'Completed': 'completed',
   'Archive It': 'archive-pending',
@@ -77,6 +78,7 @@ const STATUS_MAP_FROM_SHEET: Record<string, PageStatusType> = {
   // Also handle lowercase variants
   'not started': 'not-started',
   'working on it': 'working',
+  'working on': 'working',
   'facing issues': 'issues',
   'completed': 'completed',
   'archive it': 'archive-pending',
@@ -633,6 +635,10 @@ export function getTeamMembersLocal(): TeamMember[] {
  */
 export function addTeamMember(name: string): TeamMember[] {
   const members = getTeamMembersLocal();
+  // Names are case-insensitive ("surya" and "Surya" are the same person)
+  if (members.some(m => m.name.trim().toLowerCase() === name.trim().toLowerCase())) {
+    return members;
+  }
   const newMember: TeamMember = { name, email: '', role: 'Team Member' };
   members.push(newMember);
   saveTeamMembersLocal(members);

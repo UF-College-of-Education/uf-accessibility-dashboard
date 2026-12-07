@@ -194,8 +194,13 @@ export default function StatusCheckPage({ sites }: Props) {
 
         if (sheetData.teamMembers && sheetData.teamMembers.length > 0) {
           const existing = getTeamMembersLocal();
-          const allNames = new Set([...existing.map(m => m.name), ...sheetData.teamMembers]);
-          const mergedMembers = Array.from(allNames).map(name => ({
+          // Merge case-insensitively so "surya" and "Surya" show up once (first spelling wins)
+          const byKey = new Map<string, string>();
+          for (const raw of [...existing.map(m => m.name), ...sheetData.teamMembers]) {
+            const name = (raw || '').trim();
+            if (name && !byKey.has(name.toLowerCase())) byKey.set(name.toLowerCase(), name);
+          }
+          const mergedMembers = Array.from(byKey.values()).map(name => ({
             name,
             email: '',
             role: 'Team Member'
