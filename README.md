@@ -297,23 +297,74 @@ return results;
 2. **Create Apps Script**:
    - Open Google Sheet
    - Go to **Extensions → Apps Script**
-   - Paste the Google Apps Script code (see `GoogleAppsScript.js`)
+   - Paste the code from [`apps-script/Code.js`](apps-script/Code.js) (and the manifest settings from `apps-script/appsscript.json`)
    - Save and Deploy as Web App
    - Set "Execute as: Me" and "Who has access: Anyone"
    - Copy the Web App URL
 
+   To update an existing deployment without changing its URL, use **Deploy → Manage deployments → Edit → New version**
+   (or with [clasp](https://github.com/google/clasp): `clasp push`, `clasp create-version`, `clasp update-deployment <deploymentId> -V <version>`).
+   Never commit the Web App URL or `.clasp.json`.
+
 3. **Add to Environment**:
    ```env
    NEXT_PUBLIC_GOOGLE_SCRIPT_URL=https://script.google.com/macros/s/YOUR_SCRIPT_ID/exec
+   # Optional: set the same value as the Apps Script property SHARED_SECRET
+   # (Project Settings → Script properties) so the script only accepts requests
+   # that come through this app's /api/sheets proxy. Server-only; no NEXT_PUBLIC_ prefix.
+   SHEETS_SHARED_SECRET=some-long-random-string
    ```
 
-4. **For Vercel**: Add the same variable in Vercel Dashboard → Settings → Environment Variables
+4. **For Vercel**: Add the same variables in Vercel Dashboard → Settings → Environment Variables
+
+### How syncing works
+
+- The browser only talks to `/api/sheets`, which forwards a fixed list of actions to the Apps Script.
+- Every write runs under an Apps Script lock, so simultaneous saves can't create duplicate rows.
+- Changing a status, assignee or notes sends **only that field** (`fields: [...]`), so a stale browser can't overwrite a teammate's newer edit to a different field.
+- Rows are matched by URL (trailing slash and case ignored); all rows that share a URL are updated together.
+- "Add missing pages" sends insert-only batches (`syncPages` with `insertOnly: true`; the proxy forces this). It never changes existing rows.
+- Removing a team member removes them from the sheet's Team list too, and the sheet's list is what every browser shows.
 
 ### Sheet Structure
 
-| Column A | Column B | Column C | Column D | Column E |
-|----------|----------|----------|----------|----------|
-| Site Name | Page (hyperlink) | Assigned To | Status | Notes |
+| Column A | Column B | Column C | Column D | Column E | Column F | Column G |
+|----------|----------|----------|----------|----------|----------|----------|
+| Site Name | Page (hyperlink) | Assigned To | Status | Notes | Updated At | Completed At |
+
+Columns F and G are filled in by the script whenever a row is written through the dashboard (older rows may be blank). Team Progress uses Completed At for its daily chart.
+
+---
+
+## 🔄 Refreshing the data (offline scripts)
+
+Run from the repo root, then commit the changed files in `public/`. A push to `main` deploys.
+
+| Step | Command | Updates |
+|------|---------|---------|
+| New pages from Siteimprove | `node scripts/pull-siteimprove.mjs` (`--dry-run` to preview) | `public/sites-data1.json` (adds only; CoE hosts only, crawl noise skipped) |
+| New pages from a URL list | `node scripts/import-url-list.mjs <file>` | `public/sites-data1.json` (adds only; live-checks each URL) |
+| 404 check | `node scripts/remove-404s.mjs` | `public/404-pages.json` |
+| Theme check (Divi/Enfold) | `node scripts/detect-themes.mjs` | `public/theme-data.json` |
+| Lighthouse accessibility scan | `node scripts/lighthouse-audit.mjs` | `public/lighthouse-scores.json` (score, failing rules, previous score) |
+| Siteimprove issues snapshot | `node scripts/siteimprove-snapshot.mjs` | `public/siteimprove-snapshot.json` (pages with confirmed A/AA/ARIA issues; shown to every visitor without a live API call) |
+| Compare the two tools | `node scripts/compare-lighthouse-siteimprove.mjs [report.md]` | Markdown report only (nothing in `public/`) |
+
+The dashboard shows the Siteimprove snapshot on load and only syncs live from the API when the snapshot is more than a day old or someone clicks **Siteimprove**.
+
+The Lighthouse scan runs one Chrome at a time per process (about 8 s per page, so ~6 hours for ~2,800 pages). For a full scan, split it across separate processes and merge. Each shard needs roughly 0.7 GB of RAM; on a 24-core / 32 GB laptop, 12 shards scanned ~80 pages/min (8 shards: ~55/min), i.e. a full scan in about 35–40 minutes:
+
+```bash
+# PowerShell: start 12 shards in the background, then merge when they have all finished
+1..12 | ForEach-Object { Start-Process node -ArgumentList "scripts/lighthouse-audit.mjs","--shard=$_/12" -WindowStyle Hidden }
+node scripts/lighthouse-audit.mjs --merge
+```
+
+Pages that return 404 or 410 (Gone) are skipped and should be added to `public/404-pages.json` (run `scripts/remove-404s.mjs`).
+
+Shards can be stopped and restarted (pages scored in the last 24 hours are skipped). `--merge` keeps the newest result per page and drops pages that are no longer in any site list.
+
+`siteimprove` scripts need `SITEIMPROVE_EMAIL` and `SITEIMPROVE_API_KEY` in `.env.local`.
 
 ---
 

@@ -105,8 +105,8 @@ async function checkAllPages(pages) {
       const status = await checkStatus(url);
       results.set(url, { status, siteId });
       completed++;
-      if (status === 404) {
-        console.log(`[${completed}/${pages.length}] 404 — ${url}`);
+      if (status === 404 || status === 410) {
+        console.log(`[${completed}/${pages.length}] ${status} — ${url}`);
       } else if (completed % 50 === 0 || completed === pages.length) {
         console.log(`[${completed}/${pages.length}] checked...`);
       }
@@ -125,7 +125,7 @@ const statusMap = await checkAllPages(allUrls);
 // Collect 404 URLs
 const notFoundUrls = [];
 for (const [url, { status, siteId }] of statusMap) {
-  if (status === 404) notFoundUrls.push({ url, siteId });
+  if (status === 404 || status === 410) notFoundUrls.push({ url, siteId }); // 410 Gone = removed on purpose
 }
 
 console.log(`\n${'='.repeat(60)}`);
