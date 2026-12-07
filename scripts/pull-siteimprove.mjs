@@ -12,6 +12,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'fs';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
+import { isAllowedHost, noiseReason, dedupKey, findSiteForUrl, pathWithinSite } from './lib/url-utils.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -58,20 +59,17 @@ async function apiGet(path) {
   return res.json();
 }
 
-// Sites to exclude from pull (not part of CoE dashboard)
-const EXCLUDED_URLS = [
-  'citt.it.ufl.edu',
-  'ceecs.education.ufl.edu',
-  'UFLI.education.ufl.edu',
-];
-
 // ── Fetch all sites ──────────────────────────────────────────
+// The Siteimprove account is shared with other UF units, so only College of
+// Education hosts are pulled (see ALLOWED_HOST_SUFFIX / EXCLUDED_HOSTS in lib/url-utils.mjs).
 console.log('Fetching sites from Siteimprove...');
 const sitesData = await apiGet('/sites?page_size=100');
 const allSiSites = sitesData.items || [];
-const siSites = allSiSites.filter(s => !EXCLUDED_URLS.some(ex => (s.url || '').includes(ex)));
-const skipped = allSiSites.length - siSites.length;
-console.log(`Found ${allSiSites.length} sites in Siteimprove account${skipped ? ` (skipping ${skipped} excluded)` : ''}\n`);
+const siSites = allSiSites.filter(s => isAllowedHost(s.url || ''));
+const skippedSites = allSiSites.filter(s => !siSites.includes(s));
+console.log(`Found ${allSiSites.length} sites in Siteimprove account (pulling ${siSites.length} CoE sites)`);
+for (const s of skippedSites) console.log(`  skipped (not CoE / excluded): ${s.url}`);
+console.log('');
 
 // ── Fetch crawled pages for each site ────────────────────────
 async function fetchSitePages(siteId, siteName) {
@@ -121,11 +119,14 @@ for (const site of existing.subsites) {
   existingSiteMap.set(site.id, site);
 }
 const existingUrlSet = new Set();
+const existingKeySet = new Set(); // slash/case-insensitive duplicate check
 for (const site of existing.subsites) {
   for (const p of site.pages || []) {
     existingUrlSet.add(p.url);
+    existingKeySet.add(dedupKey(p.url));
   }
 }
+const skippedNoise = {};
 
 const beforeSiteCount = existing.subsites.length;
 const beforePageCount = existingUrlSet.size;
@@ -171,22 +172,27 @@ for (const si of siSites) {
   }
 
   // Merge pages
-  const existingPagesInSite = new Set(siteEntry.pages.map(p => p.url));
   let addedForSite = 0;
 
   for (const siPage of siPages) {
     const pageUrl = siPage.url || '';
     if (!pageUrl) continue;
-    // Only add if not already in this site AND not seen globally
-    if (!existingPagesInSite.has(pageUrl) && !existingUrlSet.has(pageUrl)) {
-      const path = pageUrl.replace(siteUrl, '/').replace(/\/\//g, '/') || '/';
-      const title = siPage.title || path.replace(/\//g, ' ').trim() || 'Untitled';
-      siteEntry.pages.push({ path, title, url: pageUrl });
-      existingPagesInSite.add(pageUrl);
-      existingUrlSet.add(pageUrl);
-      addedForSite++;
-      newPagesAdded++;
-    }
+    // Only add if not seen globally (ignoring trailing slash / case differences)
+    if (existingUrlSet.has(pageUrl) || existingKeySet.has(dedupKey(pageUrl))) continue;
+    // Skip crawl noise (calendar date views, query strings, archives, pagination...)
+    const reason = noiseReason(pageUrl);
+    if (reason) { skippedNoise[reason] = (skippedNoise[reason] || 0) + 1; continue; }
+
+    // Attach to the most specific site card (e.g. a subsite), falling back to this Siteimprove site
+    const target = findSiteForUrl(pageUrl, existing.subsites) || siteEntry;
+    const path = pathWithinSite(pageUrl, target);
+    const title = siPage.title || path.replace(/\//g, ' ').trim() || 'Untitled';
+    target.pages = target.pages || [];
+    target.pages.push({ path, title, url: pageUrl });
+    existingUrlSet.add(pageUrl);
+    existingKeySet.add(dedupKey(pageUrl));
+    addedForSite++;
+    newPagesAdded++;
   }
 
   if (addedForSite > 0 || isNewSite) {
@@ -200,6 +206,8 @@ console.log(`SUMMARY`);
 console.log(`${'='.repeat(60)}`);
 console.log(`Sites before: ${beforeSiteCount} → after: ${existing.subsites.length} (+${newSitesAdded} new)`);
 console.log(`Pages before: ${beforePageCount} → after: ${existingUrlSet.size} (+${newPagesAdded} new)`);
+const noiseTotal = Object.values(skippedNoise).reduce((a, b) => a + b, 0);
+if (noiseTotal) console.log(`Skipped ${noiseTotal} noise URLs: ${JSON.stringify(skippedNoise)}`);
 console.log(`${'='.repeat(60)}\n`);
 
 if (DRY_RUN) {
