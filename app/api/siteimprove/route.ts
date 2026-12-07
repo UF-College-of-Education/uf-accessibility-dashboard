@@ -4,6 +4,12 @@ const SITEIMPROVE_EMAIL = process.env.SITEIMPROVE_EMAIL || '';
 const SITEIMPROVE_API_KEY = process.env.SITEIMPROVE_API_KEY || '';
 const BASE_URL = 'https://api.eu.siteimprove.com/v2';
 
+// Siteimprove site IDs are numeric. Anything else (e.g. "../account?x=") would let a caller
+// reach arbitrary Siteimprove endpoints with the org's credentials, so reject it.
+function isValidSiteId(value: unknown): value is string | number {
+  return (typeof value === 'string' || typeof value === 'number') && /^\d{1,15}$/.test(String(value));
+}
+
 function getAuthHeader(): string {
   return 'Basic ' + Buffer.from(`${SITEIMPROVE_EMAIL}:${SITEIMPROVE_API_KEY}`).toString('base64');
 }
@@ -29,7 +35,7 @@ async function siteimproveGet(path: string): Promise<any> {
  * Fetch all pages for a given conformance level (a, aa, or aria)
  * Paginates through all results
  */
-async function fetchAllPagesForConformance(siteId: string, conformance: string): Promise<any[]> {
+async function fetchAllPagesForConformance(siteId: string | number, conformance: string): Promise<any[]> {
   const allPages: any[] = [];
   let page = 1;
   let totalPages = 1;
@@ -77,7 +83,7 @@ export async function GET(request: NextRequest) {
 
     if (action === 'summary') {
       const siteId = searchParams.get('siteId');
-      if (!siteId) return NextResponse.json({ error: 'siteId required' }, { status: 400 });
+      if (!isValidSiteId(siteId)) return NextResponse.json({ error: 'numeric siteId required' }, { status: 400 });
 
       const data = await siteimproveGet(`/sites/${siteId}/a11y/overview/summary`);
       return NextResponse.json({ success: true, summary: data });
@@ -101,6 +107,9 @@ export async function POST(request: NextRequest) {
     const { action, siteId } = body;
 
     if (action === 'fetchPages') {
+      if (!isValidSiteId(siteId)) {
+        return NextResponse.json({ error: 'numeric siteId required' }, { status: 400 });
+      }
       // Fetch pages separately for each conformance level (multi-filter causes API 500)
       const [aPages, aaPages, ariaPages] = await Promise.all([
         fetchAllPagesForConformance(siteId, 'a'),
