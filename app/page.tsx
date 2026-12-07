@@ -6,7 +6,6 @@ import StatusCheckPage from './components/StatusCheckPage';
 import { Site, triggerGitHubAction, fetchSites } from './components/DataService';
 import { AuditPageResult, auditManager, AuditRun } from './components/AuditService';
 import { CheckCircle, AlertCircle, History, ExternalLink, Shield, Activity } from 'lucide-react';
-import InteractiveBackground from '@/components/interactive-background';
 
 export default function Home() {
   const [activeTab, setActiveTab] = useState<'audit' | 'status'>('audit');
@@ -321,7 +320,6 @@ export default function Home() {
 
   return (
     <>
-      <InteractiveBackground />
       <main className="relative z-10 min-h-screen bg-transparent">
         {/* Header */}
         <header className="relative overflow-hidden border-b border-white/[0.06]">

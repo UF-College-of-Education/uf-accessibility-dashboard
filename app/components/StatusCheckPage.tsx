@@ -14,7 +14,6 @@ import StatusLegend from '@/components/dashboard/status-legend';
 import TeamProgress from '@/components/dashboard/team-progress';
 import DataFreshness from '@/components/dashboard/data-freshness';
 import { loadLighthouseScores, type LighthousePageData } from '@/components/dashboard/lighthouse-issues';
-import InteractiveBackground from '@/components/interactive-background';
 import {
   PageStatusType,
   STATUS_OPTIONS,
@@ -309,19 +308,19 @@ export default function StatusCheckPage({ sites }: Props) {
         setTimeout(() => setExportSuccess(false), 3000);
         alert(
           added > 0
-            ? `✅ Added ${pagesLabel(added)} to the sheet (existing rows were not changed).`
-            : '✅ Nothing was missing: every page with progress in this browser already has a row in the sheet. No rows were changed.'
+            ? `Added ${pagesLabel(added)} to the sheet (existing rows were not changed).`
+            : 'Nothing was missing: every page with progress in this browser already has a row in the sheet. No rows were changed.'
         );
       } else if (added > 0 || failed > 0) {
         alert(
-          `⚠️ Added ${added} of ${pagesLabel(added + failed)} to the sheet; ${failed} could not be confirmed. ` +
+          `Added ${added} of ${pagesLabel(added + failed)} to the sheet; ${failed} could not be confirmed. ` +
           'Existing rows were not changed. Try again later to add the rest.'
         );
       } else {
-        alert(`❌ Could not add missing pages: ${result.error}`);
+        alert(`Could not add missing pages: ${result.error}`);
       }
     } catch (error) {
-      alert(`❌ Could not add missing pages: ${error}`);
+      alert(`Could not add missing pages: ${error}`);
     } finally {
       setExporting(false);
     }
@@ -542,7 +541,6 @@ export default function StatusCheckPage({ sites }: Props) {
   // ============================================
   return (
     <TooltipProvider>
-      <InteractiveBackground />
       <div className="relative z-10 min-h-screen bg-transparent">
         {/* Top banner */}
         <header className="relative overflow-hidden border-b border-white/[0.06]">

@@ -4,7 +4,6 @@ import { useState, useEffect } from 'react';
 import { Shield, ArrowLeft } from 'lucide-react';
 import { fetchSites, Site } from '../components/DataService';
 import TeamProgress from '@/components/dashboard/team-progress';
-import InteractiveBackground from '@/components/interactive-background';
 import {
   PageStatusType,
   TeamMember,
@@ -90,7 +89,6 @@ export default function TeamProgressPage() {
 
   return (
     <>
-      <InteractiveBackground />
       <div className="relative z-10 min-h-screen bg-transparent">
         {/* Header */}
         <header className="relative overflow-hidden border-b border-white/[0.06]">

@@ -209,7 +209,7 @@ export function isGoogleSheetsConfigured(): boolean {
 }
 
 /**
- * ⭐ Fetch ALL data from Google Sheets on page load
+ * Fetch ALL data from Google Sheets on page load
  * This is the key function that enables sharing data between users!
  */
 export async function fetchAllDataFromSheet(
@@ -593,7 +593,7 @@ export async function addTeamMemberToSheet(name: string): Promise<boolean> {
 }
 
 /**
- * ⭐ NEW: Update site priority in Google Sheets
+ * Update site priority in Google Sheets
  */
 export async function updateSitePriorityInSheet(
   siteId: string,
@@ -717,7 +717,7 @@ export function getAllPageStatusesLocal(): Record<string, {
 }
 
 /**
- * ⭐ Merge sheet data into localStorage
+ * Merge sheet data into localStorage
  * Google Sheets is the single source of truth.
  * Sheet data ALWAYS overwrites localStorage to ensure all browsers see the same data.
  */
@@ -852,7 +852,7 @@ export function removeTeamMember(name: string): TeamMember[] {
 }
 
 // ============================================
-// ⭐ NEW: SITE PRIORITY FUNCTIONS
+// SITE PRIORITY FUNCTIONS
 // ============================================
 
 /**
